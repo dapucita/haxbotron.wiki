@@ -17,7 +17,8 @@ At the same time, the launcher starts RESTful api server that combined with data
 # Commands Usages
 Any players can command via chat on the game. Available commands are depends on player's hierarchy level.
 
-
+# Other Links
+[HaxBall Headless Host API](https://github.com/haxball/haxball-issues/wiki/Headless-Host)
 
 # Copyrights
 MIT License.
