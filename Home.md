@@ -14,6 +14,8 @@ After that, an webpack-bundled javascript file that compiled from typescript wil
 
 At the same time, the launcher starts RESTful api server that combined with database server for CRUDs player's data.
 
+This structures are not implemented yet :D
+
 # Commands Usages
 Any players can command via chat on the game. Available commands are depends on player's hierarchy level.
 
