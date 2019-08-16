@@ -14,6 +14,8 @@ _This manual is written in Korean._
 
 ZIP파일을 다운로드해서 압축해제 합니다.
 
+다운로드는 [메인 화면](https://github.com/dapucita/haxbotron)에 가서 위 그림대로 따라하면 됩니다.
+
 이 문서에서 설명할때는 C:\haxbotron-master 에 압축해제한 것으로 칩니다.
 
 압축해제한 폴더의 경로는 임의로 바꿔도 괜찮지만 나중에 봇 실행에 불편함이 없게 간결한 이름을 사용할 것을 추천합니다.
