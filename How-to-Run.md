@@ -12,7 +12,7 @@ _Environment in example : Windows 10 64bit_
 
 ![](https://user-images.githubusercontent.com/45658904/63103320-d7166400-bfb7-11e9-82a6-a73f82f18a44.PNG)
 
-Download .zip file and unzip it.
+Download .zip file and unzip it. Download link is on the [main page](https://github.com/dapucita/haxbotron).
 
 You can unzip in any path but I recommend you choose simple name for start the bot quickly.
 
