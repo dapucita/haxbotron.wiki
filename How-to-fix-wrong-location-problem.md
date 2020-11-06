@@ -1,4 +1,4 @@
-# How to my wrong location problem
+# How to fix wrong location problem
 
 If your room has wrong location, you can have to `bot.ts`.
 
