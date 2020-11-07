@@ -22,7 +22,7 @@ _Directory path in example : c:\haxbotron-master_
 
 ![](https://user-images.githubusercontent.com/45658904/63106221-58242a00-bfbd-11e9-960d-d88829a73d09.PNG)
 
-Download Node.js 10.x LTS version from [Node.js Website](https://nodejs.org/ko/) and install it.
+Download Node.js LTS(10.x, 14.x and so on) version from [Node.js Website](https://nodejs.org/ko/) and install it.
 
 # Step 3 : Open Command Line and Move Path
 
