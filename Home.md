@@ -22,5 +22,5 @@ Any players can command via chat on the game. Available commands are depends on 
 # Other Links
 [HaxBall Headless Host API](https://github.com/haxball/haxball-issues/wiki/Headless-Host)
 
-# Copyrights
-MIT License.
+# Copyrights 
+![MIT Licence](https://img.shields.io/github/license/dapucita/haxbotron?style=flat-square)
