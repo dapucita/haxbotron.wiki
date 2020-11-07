@@ -24,7 +24,7 @@ ZIP파일을 다운로드해서 압축해제 합니다.
 
 ![](https://user-images.githubusercontent.com/45658904/63106221-58242a00-bfbd-11e9-960d-d88829a73d09.PNG)
 
-[Node.js 홈페이지](https://nodejs.org/ko/)에 접속하여 10.x LTS 버전을 다운로드하고 설치합니다.
+[Node.js 홈페이지](https://nodejs.org/ko/)에 접속하여 LTS 버전(10.x, 14.x 등)을 다운로드하고 설치합니다.
 
 # 3단계 : 명령 프롬프트(cmd) 실행 및 경로이동
 
