@@ -25,26 +25,26 @@
 - - `선택가능`은 봇 운영자가 필요에 따라 켜고 끌 수 있다는 뜻입니다.
 
 ## 주요 버전별 로드맵
-|Version|Main Goal|Type|Optional|
-|--|--|--|--|
-|v0.0.9|*현재 버전*|||
-|v0.1|소스코드 및 설계 개선|시스템|기본적용|
-|v0.2|트롤링 방지 시스템 지원|플레이|선택가능|
-||플레이어 포인트 도입|플레이|선택가능|
-||플레이어 순위 도입|플레이|선택가능|
-|v0.3|투표에 의한 추방 지원|플레이|선택가능|
-||잠수 감시 시스템 개선|플레이|기본적용|
-|v0.4|주장전/승릴/랜덤 모드 지원|플레이|선택가능|
-|v0.5|Non-GUI 런처 지원|시스템|기본적용|
-|v0.6|GUI 런처 개선|시스템|기본적용|
-||런처에 트윅 통합|시스템|기본적용|
-|v0.7|RESTful API 도입|시스템|기본적용|
-|v0.8|Web Server 지원|시스템|선택가능|
-|v0.9|리플레이 게시 지원|시스템|선택가능|
-||플레이어 통계 게시 지원|시스템|선택가능|
-||디스코드 봇 연동 지원|시스템|선택가능|
-|v1.0|외부 DBMS 도입|시스템|기본적용|
-||플러그인 지원|시스템|기본적용|
+|Version|Main Goal|Type|Optional|in English
+|--|--|--|--|--|
+|v0.0.9|*현재 버전*|||Current Version|
+|v0.1|소스코드 및 설계 개선|시스템|기본적용|Code refactoring|
+|v0.2|트롤링 방지 시스템 지원|플레이|선택가능|Anti-trolling|
+||플레이어 포인트 도입|플레이|선택가능|Player points|
+||플레이어 순위 도입|플레이|선택가능|Player rank|
+|v0.3|투표에 의한 추방 지원|플레이|선택가능|Vote for ban|
+||잠수 감시 시스템 개선|플레이|기본적용|Improved Anti-AFK|
+|v0.4|주장전/승릴/랜덤 모드 지원|플레이|선택가능|New game rules|
+|v0.5|Non-GUI 런처 지원|시스템|기본적용|Non-GUI launcher support|
+|v0.6|GUI 런처 개선|시스템|기본적용|Improved GUI launcher|
+||런처에 트윅 통합|시스템|기본적용|Integrated tweak options|
+|v0.7|RESTful API 도입|시스템|기본적용|RESTful API|
+|v0.8|웹 페이지 지원|시스템|선택가능|Webpage support|
+|v0.9|리플레이 게시 지원|시스템|선택가능|Replay upload support|
+||플레이어 통계 게시 지원|시스템|선택가능|Player statistics support|
+||디스코드 봇 연동 지원|시스템|선택가능|Discord bot support|
+|v1.0|외부 DBMS 도입|시스템|기본적용|External DBMS|
+||플러그인 지원|시스템|기본적용|Plug-in support|
 
 
 
