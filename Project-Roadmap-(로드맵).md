@@ -1,4 +1,4 @@
-# Haxbotron 로드맵
+# Haxbotron Roadmap
 지금까지 Haxbotron을 개발하며 버전 넘버링을 아주 조금씩, 천천히 해왔습니다. 
 
 새롭게 지원할만한 것들이 너무나도 많이 남았기 때문입니다.
