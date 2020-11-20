@@ -25,10 +25,10 @@
 - - `선택가능`은 봇 운영자가 필요에 따라 켜고 끌 수 있다는 뜻입니다.
 
 ## 주요 버전별 로드맵
-|Version|Main Goal|Type|Optional|in English
-|--|--|--|--|--|
-|v0.0.9|*현재 버전*|||Current Version|
-|v0.1|소스코드 및 설계 개선|시스템|기본적용|Code refactoring|
+|Version|Main Goal|Type|Optional|in English||
+|--|--|--|--|--|--|
+|v0.0.9|||||✔️|
+|v0.1|소스코드 및 설계 개선|시스템|기본적용|Code refactoring|🔄|
 |v0.2|트롤링 방지 시스템 지원|플레이|선택가능|Anti-trolling|
 ||플레이어 포인트 도입|플레이|선택가능|Player points|
 ||플레이어 순위 도입|플레이|선택가능|Player rank|
