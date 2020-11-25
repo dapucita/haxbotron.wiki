@@ -2,21 +2,23 @@ _This manual is written in Korean._
 
 # 설치와 실행 방법
 
-공개된 릴리즈 버전을 사용하거나, 직접 소스코드를 빌드하여 Haxbotron을 실행할 수 있습니다.
+공개된 릴리즈 버전이나 원본 소스코드를 다운로드한 후 빌드하면 Haxbotron을 실행할 수 있습니다.
 
-이 문서에서는 직접 빌드하고 실행하는 방법을 소개합니다.
+이 문서에서는 릴리즈 버전을 다운로드하여 빌드하는 방법을 소개합니다.
 
 윈도우10 64비트를 사용한다고 가정하며 사용자 환경에 따라 대동소이할 수 있습니다.
 
 # 1단계 : 봇 파일 다운로드 및 압축해제
 
-![](https://user-images.githubusercontent.com/45658904/63103320-d7166400-bfb7-11e9-82a6-a73f82f18a44.PNG)
+![](https://user-images.githubusercontent.com/45658904/100192750-da77f980-2f35-11eb-9c75-1fa417dcf520.PNG)
 
-ZIP파일을 다운로드해서 압축해제 합니다.
+다운로드하기 위해 먼저 [메인 화면](https://github.com/dapucita/haxbotron)에 가서 우측 메뉴의 `Releases` 항목을 여세요.
 
-다운로드는 [메인 화면](https://github.com/dapucita/haxbotron)에 가서 위 그림대로 따라하면 됩니다.
+![](https://user-images.githubusercontent.com/45658904/100192791-e95eac00-2f35-11eb-88d1-cf1cba6c2305.PNG)
 
-이 문서에서 설명할때는 C:\haxbotron-master 에 압축해제한 것으로 칩니다.
+원하는 버전의 압축파일을 다운로드해서 적당한 위치에 압축해제 합니다.
+
+이 문서에서 설명할때는 `C:\haxbotron-master` 에 압축해제한 것으로 칩니다.
 
 압축해제한 폴더의 경로는 임의로 바꿔도 괜찮지만 나중에 봇 실행에 불편함이 없게 간결한 이름을 사용할 것을 추천합니다.
 
