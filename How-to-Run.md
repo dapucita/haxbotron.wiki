@@ -2,21 +2,25 @@ _This manual is written in English._
 
 # How to Run
 
-You can use released version or build manually and run it.
+You have to download the source code and build it for run Haxbotron.
 
 We will learn how to build and run in this document.
 
 _Environment in example : Windows 10 64bit_
 
-# Step 1 : Download and Unzip
+# Step 1 : Download and Uncompress
 
-![](https://user-images.githubusercontent.com/45658904/63103320-d7166400-bfb7-11e9-82a6-a73f82f18a44.PNG)
+![](https://user-images.githubusercontent.com/45658904/100192750-da77f980-2f35-11eb-9c75-1fa417dcf520.PNG)
 
-Download .zip file and unzip it. Download link is on the [main page](https://github.com/dapucita/haxbotron).
+To download, first go to our [main page](https://github.com/dapucita/haxbotron) and open the `Release` item on the right side menu.
+
+![](https://user-images.githubusercontent.com/45658904/100192791-e95eac00-2f35-11eb-88d1-cf1cba6c2305.PNG)
+
+Then download the compressed file of the version you want and uncompress it to the appropriate location.
 
 You can unzip in any path but I recommend you choose simple name for start the bot quickly.
 
-_Directory path in example : c:\haxbotron-master_
+_Directory path in example : `c:\haxbotron-master`_
 
 # Step 2 : Install Node.js
 
