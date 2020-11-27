@@ -3,25 +3,29 @@ You can decide whether to use these features by modifying the `resources/setting
 
 If the file has been modified, you have to command `npm run build` in command-line once again to reflect it completely.
 
-## Away From Keyboard
-`afkCountLimit`
+_Notice that 1000 milliseconds are equivalent to 1 second._
 
-## Anti Re-Join Flood
-`antiJoinFlood`
+## Away From Keyboard
+`afkCountLimit` : Limitation for allow Away from keyboard
 
 ## Chat Profanity Filter
-`chatFiltering`
+`chatFiltering` : Switch on/off for filtering chat messages
 
-`joinFloodBanMillisecs`
+## Anti Re-Join Flood
+`antiJoinFlood` : Switch on/off for Anti rejoin flooding
+
+`joinFloodIntervalMillisecs` : Time interval limitation for allow rejoin
+
+`joinFloodBanMillisecs` : Prohibited time for join again
 
 ## Anti Chat Flood
-`antiChatFlood`
+`antiChatFlood` : Switch on/off for Anti chat flooding
 
-`chatFloodCriterion`
+`chatFloodCriterion` : Limitation for allow chat in a row
 
 ## Anti OGs Flood
-`antiOgFlood`
+`antiOgFlood` : Switch on/off for Anti OGs flooding
 
-`ogFloodCriterion`
+`ogFloodCriterion` : Limitation for make OGs in a row
 
-`ogFloodBanMillisecs`
+`ogFloodBanMillisecs` : Prohibited time for join again
