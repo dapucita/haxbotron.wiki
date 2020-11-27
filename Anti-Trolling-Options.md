@@ -11,8 +11,10 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 ## Chat Profanity Filter
 `chatFiltering` : Switch on/off for filtering chat messages
 
-## Anti Re-Join Flood
+## Anti Rejoin Flood
 `antiJoinFlood` : Switch on/off for Anti rejoin flooding
+
+`joinFloodAllowLimitation` : Limitation for allow rejoin in a row
 
 `joinFloodIntervalMillisecs` : Time interval limitation for allow rejoin
 
