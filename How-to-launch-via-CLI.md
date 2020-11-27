@@ -8,7 +8,9 @@ You can launch the host via `cli.ts`.
 
 Open command line and type it like below:
 
-`npm run cli`
+```
+npm run cli
+```
 
 If you didn't build yet, you have to build it first like below:
 
