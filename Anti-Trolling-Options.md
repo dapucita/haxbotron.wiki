@@ -31,3 +31,7 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 `ogFloodCriterion` : Limitation for make OGs in a row
 
 `ogFloodBanMillisecs` : Prohibited time for join again
+
+## Prohibit Ban Without Permission
+`antiBanNoPermission` : Switch on/off for Prohibit Ban without permission
+`banNoPermissionBanMillisecs` : Prohibited time for join again
