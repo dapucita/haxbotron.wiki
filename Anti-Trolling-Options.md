@@ -33,6 +33,22 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 `ogFloodBanMillisecs` : Prohibited time for join again
 
 ## Prohibit Ban Without Permission
-`antiBanNoPermission` : Switch on/off for Prohibit Ban without permission
+`antiBanNoPermission` : Switch on/off for Prohibit Ban Without Permission
 
 `banNoPermissionBanMillisecs` : Prohibited time for join again
+
+## Prohibit Game Starting With Insufficient Players
+`antiInsufficientStartAbusing` : Switch on/off for Game Starting With Insufficient Players
+
+`insufficientStartAllowLimitation` : Limitation for game starting abusing in a row
+
+`insufficientStartAbusingBanMillisecs` : Prohibited time for join again
+
+## Prohibit Abusing For Kick Other Players
+`antiPlayerKickAbusing` : Switch on/off for Prohibit Abusing For Kick Other Players
+
+`playerKickAllowLimitation` : Limitation for kick abusing in a row
+
+`playerKickIntervalMillisecs` : Time interval limitation for allow kick in a row
+
+`playerKickAbusingBanMillisecs` : Prohibited time for join again
