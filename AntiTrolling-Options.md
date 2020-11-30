@@ -1,4 +1,4 @@
-# Anti-Trolling Options
+# AntiTrolling Options
 You can decide whether to use these features by modifying the `resources/settings.json` file.
 
 If the file has been modified, you have to command `npm run build` in command-line once again to reflect it completely.
@@ -52,3 +52,6 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 `playerKickIntervalMillisecs` : Time interval limitation for allow kick in a row
 
 `playerKickAbusingBanMillisecs` : Prohibited time for join again
+
+## Prohibit AFK Notifications Of Muted Players
+`antiAFKFlood` : Switch on/off for Prohibit AFK Notifications Of Muted Players
