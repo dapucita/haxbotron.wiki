@@ -21,7 +21,7 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 `joinFloodBanMillisecs` : Prohibited time for join again
 
 ## Anti Chat Flood
-`antiChatFlood` : Switch on/off for Anti chat flooding
+`antiChatFlood` : Switch on/off for Anti chat flooding (eg. chat rush)
 
 `chatFloodCriterion` : Limitation for allow chat in a row
 
@@ -44,8 +44,8 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 
 `insufficientStartAbusingBanMillisecs` : Prohibited time for join again
 
-## Prohibit Abusing For Kick Other Players
-`antiPlayerKickAbusing` : Switch on/off for Prohibit Abusing For Kick Other Players
+## Prohibit Player Kick Abusing
+`antiPlayerKickAbusing` : Switch on/off for Prohibit Player Kick Abusing
 
 `playerKickAllowLimitation` : Limitation for kick abusing in a row
 
@@ -55,3 +55,10 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 
 ## Prohibit AFK Notifications Of Muted Players
 `antiAFKFlood` : Switch on/off for Prohibit AFK Notifications Of Muted Players
+
+## Prohibit Mute Abusing
+`antiMuteAbusing` : Switch on/off for Prohibit Mute Abusing
+
+`muteAllowIntervalMillisecs` : Time interval limitation for allow mute such player again
+
+`muteDefaultMillisecs` : Default mute time by system (eg. chat flood)
