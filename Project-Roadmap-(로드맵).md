@@ -32,7 +32,7 @@
 |v0.2|트롤링 방지 시스템 지원|플레이|선택가능|Anti-trolling|✔️|
 |v0.3|플레이어 포인트 도입|플레이|선택가능|Player points|
 ||플레이어 순위 도입|플레이|선택가능|Player rank|
-||투표에 의한 추방 지원|플레이|선택가능|Vote for ban|
+||투표에 의한 추방 지원|플레이|선택가능|Vote for ban|✔️|
 ||잠수 감시 시스템 개선|플레이|기본적용|Improved Anti-AFK|
 |v0.4|주장전/승릴/랜덤 모드 지원|플레이|선택가능|New game rules|
 |v0.5|Non-GUI 런처 지원|시스템|기본적용|Non-GUI launcher support|
