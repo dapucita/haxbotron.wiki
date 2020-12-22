@@ -22,6 +22,10 @@ If you(the player) type a command by chat...
 
 `!poss` shows you possessions rate of both Read and Blue team.
 
+`!vote` shows the voting status.
+
+`!vote #ID` vote or cancel for a specific player .
+
 `!afk MSG` switches to idle status, or return to active status if already in afk mode. MSG is the reason, and it can be skipped.
 
 ## Game Commands for Captain Players
@@ -51,3 +55,5 @@ If you(the super admin) type a command by chat...
 `!super ban ID` bans that player whose numeric ID is ID.
 
 `!super banclear all` clears the list of banned players.
+
+`!super banlist` shows all the list of banned players.
