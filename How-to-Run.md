@@ -73,6 +73,8 @@ You could see the GUI-based window.
 
 DO NOT CLOSE the Command Line window.
 
+_If you want to launch the bot on the console instead of GUI launcher, you can use [CLI Launcher](https://github.com/dapucita/haxbotron/wiki/How-to-launch-via-CLI)._
+
 # Step 7 : Run
 
 Edit the settings.
