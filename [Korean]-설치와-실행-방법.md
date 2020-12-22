@@ -80,7 +80,7 @@ _만약 C드라이브 대신 D, E와 같은 다른 드라이브에 압축해제�
 
 아직 명령 프롬프트 창을 닫지 마세요.
 
-GUI 런처 대신 콘솔 창에서 실행하려면 [CLI 런처를 사용](https://github.com/dapucita/haxbotron/wiki/How-to-launch-via-CLI) 해야 합니다.
+_GUI 런처 대신 콘솔 창에서 실행하려면 [CLI 런처를 사용](https://github.com/dapucita/haxbotron/wiki/How-to-launch-via-CLI) 해야 합니다._
 
 # 7단계 : 봇 설정 및 시작
 
