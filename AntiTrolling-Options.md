@@ -80,6 +80,11 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 
 `muteDefaultMillisecs` : Default mute time by system (eg. chat flood)
 
+## Prohibit Abscond from Game
+`antiGameAbscond` : Switch on/off for Prohibit Abscond from Game
+
+`gameAbscondBanMillisecs` : Prohibited time for join again
+
 ## Rerolling when winning streak continues
 
 `rerollWinStreak` : Switch on/off for reroll when winning streak continues
