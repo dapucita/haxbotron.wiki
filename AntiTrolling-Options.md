@@ -5,8 +5,23 @@ If the file has been modified, you have to command `npm run build` in command-li
 
 _Notice that 1000 milliseconds are equivalent to 1 second._
 
+## Vote to ban
+`banVoteEnable` : Switch on/off for vote to ban
+
+`banVoteBanMillisecs` : Prohibited time for join again
+
+`banVoteAllowMinimum` : Minimum requirement for activate vote
+
+`banVoteExecuteMinimum` : Minimum requirement for execute ban
+
 ## Away From Keyboard
 `afkCountLimit` : Limitation for allow Away from keyboard
+
+## Sleeping by afk command
+
+`afkCommandAutoKick` : Switch on/off for automatically kick afk player who has overed limitation time.
+
+`afkCommandAutoKickAllowMillisecs` : Limitation time for allow sleeping by afk command
 
 ## Chat Profanity Filter
 `chatFiltering` : Switch on/off for filtering chat messages
@@ -54,7 +69,9 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 `playerKickAbusingBanMillisecs` : Prohibited time for join again
 
 ## Prohibit AFK Notifications Of Muted Players
-`antiAFKFlood` : Switch on/off for Prohibit AFK Notifications Of Muted Players
+`antiAFKFlood` : Switch on/off for Prohibit AFK Command Notifications Of Muted Players
+
+`antiAFKAbusing` : Switch on/off for Prohibit the player in the match use afk command
 
 ## Prohibit Mute Abusing
 `antiMuteAbusing` : Switch on/off for Prohibit Mute Abusing
@@ -62,3 +79,9 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 `muteAllowIntervalMillisecs` : Time interval limitation for allow mute such player again
 
 `muteDefaultMillisecs` : Default mute time by system (eg. chat flood)
+
+## Rerolling when winning streak continues
+
+`rerollWinStreak` : Switch on/off for reroll when winning streak continues
+
+`rerollWinstreakCriterion` : Limitation for winning streak continues
