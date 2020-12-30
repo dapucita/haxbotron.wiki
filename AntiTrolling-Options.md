@@ -5,6 +5,9 @@ If the file has been modified, you have to command `npm run build` in command-li
 
 _Notice that 1000 milliseconds are equivalent to 1 second._
 
+## Anti Malicious Behaviour
+`maliciousBehaviourBanCriterion` : Limitation for tolerate malicious behaviour like Brute force attack
+
 ## Vote to ban
 `banVoteEnable` : Switch on/off for vote to ban
 
