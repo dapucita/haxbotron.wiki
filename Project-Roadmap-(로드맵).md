@@ -30,10 +30,11 @@
 |v0.0.9|||||✔️|
 |v0.1|소스코드 및 설계 개선|시스템|기본적용|Code refactoring|✔️|
 |v0.2|트롤링 방지 시스템 지원|플레이|선택가능|Anti-trolling|✔️|
-|v0.3|플레이어 포인트 도입|플레이|선택가능|Player points|
-||플레이어 순위 도입|플레이|선택가능|Player rank|
+|v0.3|자동운영 모드 지원|플레이|선택가능|Auto operating game mode|✔️|
 ||투표에 의한 추방 지원|플레이|선택가능|Vote for ban|✔️|
-||잠수 감시 시스템 개선|플레이|기본적용|Improved Anti-AFK|
+||잠수 감시 시스템 개선|플레이|기본적용|Improved Anti-AFK|✔️|
+||플레이어 포인트 도입|플레이|선택가능|Player pointsk|
+||플레이어 순위 도입|플레이|선택가능|Player rank|
 |v0.4|주장전/승릴/랜덤 모드 지원|플레이|선택가능|New game rules|
 |v0.5|Non-GUI 런처 지원|시스템|기본적용|Non-GUI launcher support|
 |v0.6|GUI 런처 개선|시스템|기본적용|Improved GUI launcher|
