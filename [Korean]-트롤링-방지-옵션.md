@@ -82,7 +82,7 @@ _이 옵션을 사용하는 경우 관리자이더라도 추방되며, 슈퍼관
 
 `antiAFKAbusing` : 게임에 참여중인 플레이어가 afk 명령어를 통해 잠수하는 것을 금지할 지 결정합니다.
 
-_afk 명령어를 원천적으로 비활성하려면 명령어 비활성화에 대한 문서를 참조하세요._
+_afk 명령어를 원천적으로 비활성하려면 [명령어 비활성화에 대한 문서](https://github.com/dapucita/haxbotron/wiki/How-to-disable-some-game-commands)를 참조하세요._
 
 ## 음소거
 `antiMuteAbusing` : 특정 플레이어에 대해 곧바로 음소거하는 것을 허용하지 않을 지 결정합니다.
