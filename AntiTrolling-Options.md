@@ -93,3 +93,17 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 `rerollWinStreak` : Switch on/off for reroll when winning streak continues
 
 `rerollWinstreakCriterion` : Limitation for winning streak continues
+
+## Guarantee Playing Time
+
+`guaranteePlayingTime`: Switch on/off for guarantee minimum playing time for team player.
+
+_To use this option, you must have enabled auto-operating mode for your current gamerule._
+
+_If this option is enabled, players who have played less than the minimum playing time will also be put into the next game if they lose._
+
+_This option does not guarantee when teams are shuffled due to winning consecutive games._
+
+`guaranteedPlayingTimeSeconds` : Minimum playing time to guarantee
+
+_The time unit for this option is seconds, not milliseconds._
