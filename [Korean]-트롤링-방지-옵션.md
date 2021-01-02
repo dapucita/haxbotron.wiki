@@ -115,3 +115,7 @@ _이 옵션을 사용하더라도 연승으로 인해 팀이 섞이면 투입이
 `guaranteedPlayingTimeSeconds` : 보장할 최소 게임 시간을 결정합니다.
 
 _이 옵션의 시간 단위는 밀리초(millisecs)가 아닌 초(secs)입니다._
+
+## 티어별 아바타 지정
+
+`avatarOverridingByTier` : 레이팅 티어에 따라 플레이어의 아바타를 덮어쓸 지 결정합니다.
