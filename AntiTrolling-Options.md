@@ -107,3 +107,7 @@ _This option does not guarantee when teams are shuffled due to winning consecuti
 `guaranteedPlayingTimeSeconds` : Minimum playing time to guarantee
 
 _The time unit for this option is seconds, not milliseconds._
+
+## Avatar Overriding By Tier
+
+`avatarOverridingByTier` : Switch on/off for override players' avatar by tier.
