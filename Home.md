@@ -6,7 +6,7 @@ This wiki shows you detailed informations about Haxbotron application.
 Most fundamental informations are on README.md :)
 
 # Operating principle
-![](https://user-images.githubusercontent.com/45658904/60391343-5bf01000-9b27-11e9-969b-c1a9782f52ff.png)
+![structure](https://user-images.githubusercontent.com/45658904/103480865-5fe6a780-4e1a-11eb-8831-c386df8e2329.png)
 
 The bot launcher loads puppeteer -headless web browser- in first time.
 
