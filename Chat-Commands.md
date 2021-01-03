@@ -1,4 +1,6 @@
 # Chat Commands available in Game
+Any players can command via chat on the game. Available commands are depends on player's hierarchy level.
+
 ## Game Commands for Players
 If you(the player) type a command by chat...
 
