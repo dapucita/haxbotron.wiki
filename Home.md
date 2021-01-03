@@ -1,26 +1,27 @@
 # Haxbotron
-Welcome to the haxbotron wiki!
+Welcome to the `Haxbotron Wiki`!
 
-This wiki shows you detailed informations about Haxbotron application.
+This wiki shows you detailed informations about `Haxbotron` Project.
 
-Most fundamental informations are on README.md :)
+Check also `README.md` and documents in `docs`.
 
-# Operating principle
+## Operating Structure
 ![structure](https://user-images.githubusercontent.com/45658904/103480865-5fe6a780-4e1a-11eb-8831-c386df8e2329.png)
 
-The bot launcher loads puppeteer -headless web browser- in first time.
+`Game Server(core)`, `DB Server`, and `API Server` launch independently and then work together.
 
-After that, an webpack-bundled javascript file that compiled from typescript will be injected that headless host.
+`3rd party Applications(and Services)` can access game data via `API Server`.
 
-At the same time, the launcher starts RESTful api server that combined with database server for CRUDs player's data.
+After connected to `Game Server` by `Server Manager`, new game host will be created with initial configuration data.
 
-This structures are not implemented yet :D
+`Game Server` will open `Puppeteer`, a headless chromium browser, and inject the bot script written in Javascript, that is compiled from Typescript and bundled by Webpack, to `Haxball Headless Host`.
 
-# Commands Usages
-Any players can command via chat on the game. Available commands are depends on player's hierarchy level.
+So players can play in the game room powered by headless host.
 
-# Other Links
+## Other Links
 [HaxBall Headless Host API](https://github.com/haxball/haxball-issues/wiki/Headless-Host)
 
-# Copyrights 
+[haxball-hotsmall-challenge](https://github.com/dapucita/haxball-hotsmall-challenge)
+
+## Copyrights 
 ![MIT Licence](https://img.shields.io/github/license/dapucita/haxbotron?style=flat-square)
