@@ -11,8 +11,8 @@ If you want to use these, you need to uncheck headless option for open the puppe
 
 `window.onEmergency.ban(playerID: number, msg?: string)`
 
-`window.onEmergency.banclearall()`
+~~`window.onEmergency.banclearall()`~~ _removed_
 
-`window.onEmergency.banlist()`
+~~`window.onEmergency.banlist()`~~ _removed_
 
 `window.onEmergency.password(password?: string)`
