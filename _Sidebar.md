@@ -1,2 +1,7 @@
-- 1
-- 2
+🏠 Home
+
+🌱 Getting Started
+
+🎮 Core Server
+
+💾 DB Server
