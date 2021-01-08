@@ -1,3 +1,9 @@
+**Sorry, these documents are being revised now.**
+
+**For more information, please visit our [Discord](https://discord.gg/qfg45B2).**
+
+***
+
 # Haxbotron
 Welcome to the `Haxbotron Wiki`!
 
