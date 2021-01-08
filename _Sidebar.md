@@ -1,4 +1,4 @@
-🏠 Home
+🏠 [Home](https://github.com/dapucita/haxbotron/wiki)
 
 🌱 Getting Started
 
