@@ -2,6 +2,8 @@
 
 🌱 Getting Started
 
-🎮 Core Server
+⚽ Game Playing
+
+🤖 Core Server
 
 💾 DB Server
