@@ -1,7 +1,3 @@
-# It's not completed yet.
-# It's not completed yet.
-
-
 _This manual is written in English._
 
 # How to Run
