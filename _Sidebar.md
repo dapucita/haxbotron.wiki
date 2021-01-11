@@ -1,6 +1,6 @@
 🏠 [Home](https://github.com/dapucita/haxbotron/wiki)
 
-🌱 Getting Started
+🌱 [Getting Started](https://github.com/dapucita/haxbotron/wiki/Getting-Started)
 
 ⚽ Game Playing
 
