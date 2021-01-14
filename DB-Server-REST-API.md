@@ -128,7 +128,7 @@
 ***
 
 ## BanList
-### ⛹️ Create Player
+### 🚫 Create Ban List
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
@@ -145,7 +145,7 @@
 |204|||
 |400|error||
 
-### ⛹️ Read Players
+### 🚫 Read All Ban List
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
@@ -161,7 +161,7 @@
 |200|BanListModel[]||
 |404|error||
 
-### ⛹️ Read Player
+### 🚫 Read Ban List
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
@@ -177,7 +177,7 @@
 |200|BanListModel||
 |404|error||
 
-### ⛹️ Update Player
+### 🚫 Update Ban List
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
@@ -194,7 +194,7 @@
 |204|||
 |404|error||
 
-### ⛹️ Delete Player
+### 🚫 Delete Ban List
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
@@ -210,5 +210,54 @@
 |204|||
 |404|error||
 
+***
 
+## SuperAdmin
+### 🔑 Create Super Admin Key
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/superadmin/|register new super admin key.|
 
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|SuperAdminModel||Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204|||
+|400|error||
+
+### 🔑 Read Super Admin Key
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/superadmin/:key|read super admin key `:key`|
+
+#### Request Body
+|Key|Type|Description|Required|
+|--|--|--|--|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|SuperAdminModel||
+|404|error||
+
+### 🔑 Delete Super Admin Key
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/superadmin/:key|delete super admin key`:key`.|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204|||
+|404|error||
