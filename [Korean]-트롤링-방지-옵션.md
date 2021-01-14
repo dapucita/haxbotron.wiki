@@ -96,6 +96,8 @@ _afk 명령어를 원천적으로 비활성하려면 [명령어 비활성화에 
 
 `gameAbscondBanMillisecs` : 탈주한 경우의 재입장 금지 시간을 결정합니다.
 
+`gameAbscondRatingPenalty` : 탈주한 경우의 감소할 레이팅 점수를 결정합니다.
+
 ## 연승 시 섞기
 
 `rerollWinStreak` : 한 팀이 계속하여 승리한 경우 팀을 섞을지 결정합니다.
