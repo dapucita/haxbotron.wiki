@@ -26,6 +26,20 @@
 |leftDate|number||
 |malActCount|number||
 
+### BanListModel Type
+|Name|Type|Description|
+|--|--|--|
+|conn|string||
+|reason|string||
+|register|number||
+|expire|number||
+
+### SuperAdminModel Type
+|Name|Type|Description|
+|--|--|--|
+|key|string||
+|description|string||
+
 ***
 
 ## Player
@@ -99,7 +113,7 @@
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
-|DELETE|/player/:auth|delte player `:auth`|
+|DELETE|/player/:auth|delete player `:auth`|
 
 #### Request Body
 |Type|Description|Required|
@@ -110,5 +124,91 @@
 |--|--|--|
 |204|||
 |404|error||
+
+***
+
+## BanList
+### ⛹️ Create Player
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/banlist/|register new player into ban list.|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|BanListModel||Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204|||
+|400|error||
+
+### ⛹️ Read Players
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/banlist/|get all banned players list.|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|BanListModel[]||
+|404|error||
+
+### ⛹️ Read Player
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/banlist/:conn|read banned player `:conn`|
+
+#### Request Body
+|Key|Type|Description|Required|
+|--|--|--|--|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|BanListModel||
+|404|error||
+
+### ⛹️ Update Player
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|PUT|/player/:conn|update banned player `:conn`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|BanListModel||Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204|||
+|404|error||
+
+### ⛹️ Delete Player
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/banlist/:conn|delete player `:conn` from ban list.|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204|||
+|404|error||
+
 
 
