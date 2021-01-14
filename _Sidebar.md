@@ -6,4 +6,4 @@
 
 🤖 Core Server
 
-💾 DB Server
+💾 [DB Server](https://github.com/dapucita/haxbotron/wiki/DB-Server)
