@@ -1,4 +1,4 @@
-# DB Server REST API
+# DB Server REST API Specification
 |API Version|Root URL|Description|
 |--|--|--|
 |v1|/api/v1/:ruid|`:ruid` means room unique identifier.|
