@@ -88,6 +88,8 @@ _Notice that 1000 milliseconds are equivalent to 1 second._
 
 `gameAbscondBanMillisecs` : Prohibited time for join again
 
+`gameAbscondRatingPenalty` : Reduction of rating score as abscond penalty
+
 ## Rerolling when winning streak continues
 
 `rerollWinStreak` : Switch on/off for reroll when winning streak continues
