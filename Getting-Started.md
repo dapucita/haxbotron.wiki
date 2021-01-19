@@ -1,5 +1,7 @@
 Language : English, Korean(한국어)
 
+***
+
 _This manual is written in English and based on v0.3.4._
 # Getting Started
 Welcome to start with `Haxbotron`!
