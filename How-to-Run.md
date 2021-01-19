@@ -1,5 +1,13 @@
 _This manual is written in English._
 
+This document is outdated.
+
+Please refer to latest version! (click [here](https://github.com/dapucita/haxbotron/wiki/Getting-Started))
+
+
+***
+
+
 # How to Run
 
 You have to download the source code and build it for run Haxbotron.
