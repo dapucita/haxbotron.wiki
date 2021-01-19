@@ -1,3 +1,7 @@
+**Sorry, this document is being revised now.**
+
+**For more information, please visit our [Discord](https://discord.gg/qfg45B2).**
+
 # Placeholders for interpolation
 You can use placeholders for express dynamic values on the text resources.
 Usage sample : `'Welcome, {playerName}!'`
