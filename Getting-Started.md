@@ -1,4 +1,4 @@
-Language : English, Korean(한국어)
+Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wiki/%5BKorean%5D-%EC%B2%98%EC%9D%8C-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 
 ***
 
