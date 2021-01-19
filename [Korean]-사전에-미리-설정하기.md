@@ -1,3 +1,7 @@
+Language : [English](https://github.com/dapucita/haxbotron/wiki/How-to-Configure-Initially), Korean(한국어)
+
+***
+
 _This manual is written in Korean._
 # 사전에 미리 설정하기
 봇에 관련된 여러 옵션들에 대해 설정을 미리 할 수 있습니다.
