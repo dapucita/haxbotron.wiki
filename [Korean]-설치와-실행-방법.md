@@ -1,5 +1,12 @@
 _This manual is written in Korean._
 
+이 문서는 구 버전용 문서입니다.
+
+최신 문서를 보려면 [여기](https://github.com/dapucita/haxbotron/wiki/%5BKorean%5D-%EC%B2%98%EC%9D%8C-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)로 가주세요.
+
+***
+
+
 # 설치와 실행 방법
 
 공개된 릴리즈 버전이나 원본 소스코드를 다운로드한 후 빌드하면 Haxbotron을 실행할 수 있습니다.
