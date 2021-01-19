@@ -1,6 +1,4 @@
-# It's not completed yet.
-# It's not completed yet.
-# It's not completed yet.
+Language : English, Korean(한국어)
 
 _This manual is written in English and based on v0.3.4._
 # Getting Started
@@ -86,7 +84,9 @@ It's not over yet. You have to launch `core` server. That server is main game se
 
 > npm start
 
-Congratulations! The `core` server has also started.
+Congratulations! The `core` server has also started. You can see that the GUI launcher has run.
+
+_If you want to launch the bot on the console instead of GUI launcher, you can use [CLI Launcher](https://github.com/dapucita/haxbotron/wiki/How-to-launch-via-CLI)._
 
 ## Step 6. Startup Settings
 You started your servers, but you haven't opened a game room yet.
@@ -99,5 +99,17 @@ You can get the token from [here](https://www.haxball.com/headlesstoken).
 
 > Token obtained: "abcdefghijklmnopqrstuvwxyz"
 
-Copy the string without double quotation and paste it.
+Copy the string without double quotation and paste it into the input box.
+
+![](https://user-images.githubusercontent.com/45658904/63109573-80635700-bfc4-11e9-9692-1ac0a0c68c51.PNG)
+
+Delete password for other players could enter the room without password.
+
+Stay the public checkbox for your room could be seen on the room list.
+
+Click the Run button if you are ready.
+
+You can get the room link in a few seconds, or try it again.
+
+DO NOT CLOSE the Command Line window during operating the room.
 
