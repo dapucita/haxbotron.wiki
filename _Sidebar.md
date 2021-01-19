@@ -2,7 +2,7 @@
 
 🌱 [Getting Started](https://github.com/dapucita/haxbotron/wiki/Getting-Started)
 
-⚽ Game Playing
+⚽ [Game Playing](https://github.com/dapucita/haxbotron/wiki/Game-Playing)
 
 🤖 [Core Server](https://github.com/dapucita/haxbotron/wiki/Core-Server)
 
