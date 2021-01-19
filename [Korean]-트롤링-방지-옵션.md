@@ -1,3 +1,5 @@
+Language : [English](https://github.com/dapucita/haxbotron/wiki/AntiTrolling-Options), Korean(한국어)
+
 _This manual is written in Korean._
 ***
 # 트롤링 방지 옵션
