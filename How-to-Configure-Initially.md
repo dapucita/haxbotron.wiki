@@ -1,3 +1,5 @@
+Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wiki/%5BKorean%5D-%EC%82%AC%EC%A0%84%EC%97%90-%EB%AF%B8%EB%A6%AC-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+***
 # How to Configure Initially
 
 You can configure some initial settings for Haxbotron application.
