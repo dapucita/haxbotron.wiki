@@ -2,7 +2,7 @@ Language : [English](https://github.com/dapucita/haxbotron/wiki/Getting-Started)
 
 ***
 
-_This manual is written in English and based on v0.3.4._
+_이 문서는 0.3.4 버전을 기준으로 작성되었습니다._
 # 처음 시작하기
 `Haxbotron`를 선택하신 것을 환영합니다.
 
