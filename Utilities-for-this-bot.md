@@ -1,5 +1,5 @@
 # Utilities for this bot
-## haxbotron-player-cat
+## haxbotron-player-cat (outdated)
 ```
 This is an utility for check players' data from haxbotron and hotsmall-challenge.
 To run this program 'Microsoft .NET 5' must be installed on your computer. (or you can use a standalone version)
