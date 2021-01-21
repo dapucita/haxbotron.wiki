@@ -64,3 +64,6 @@ If you want to change given chances of placement games, open `resources/HElo/rat
 _`factor_k` properties are important for rating calculation. Do not change these values without sufficient understand._
 
 You have to build again for apply the changes.
+
+## More information
+See also [HElo Rating System](https://github.com/dapucita/haxbotron/wiki/HElo-Rating-System).
