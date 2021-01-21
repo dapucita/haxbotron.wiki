@@ -7,6 +7,7 @@
 - [How to disable some game commands](https://github.com/dapucita/haxbotron/wiki/How-to-disable-some-game-commands)
 - [How to load custom map](https://github.com/dapucita/haxbotron/wiki/How-to-load-custom-map)
 - [How to set custom game rule](https://github.com/dapucita/haxbotron/wiki/How-to-set-custom-game-rule)
+- [How to change avatars by rating and tier](https://github.com/dapucita/haxbotron/wiki/How-to-change-avatars-by-rating-and-tier)
 - [Emergency tools in game](https://github.com/dapucita/haxbotron/wiki/Emergency-tools-on-GUI-Launcher)
 - [Player Hierarchy](https://github.com/dapucita/haxbotron/wiki/Player-Hierarchy)
 - [Colorset for Game Messages](https://github.com/dapucita/haxbotron/wiki/Colorset-for-Game-Messages)
