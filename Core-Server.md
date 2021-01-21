@@ -6,6 +6,7 @@
 - [Placeholders for interpolation](https://github.com/dapucita/haxbotron/wiki/Placeholders-for-interpolation)
 - [Anti-Trolling options](https://github.com/dapucita/haxbotron/wiki/AntiTrolling-Options)
 - [How to disable some game commands](https://github.com/dapucita/haxbotron/wiki/How-to-disable-some-game-commands)
+- [How to load custom map](https://github.com/dapucita/haxbotron/wiki/How-to-load-custom-map)
 - [Colorset for Game Messages](https://github.com/dapucita/haxbotron/wiki/Colorset-for-Game-Messages)
 - [HElo Rating System](https://github.com/dapucita/haxbotron/wiki/HElo-Rating-System)
 - [Other Utilities](https://github.com/dapucita/haxbotron/wiki/Utilities-for-this-bot)
