@@ -115,3 +115,5 @@ _The time unit for this option is seconds, not milliseconds._
 ## Avatar Overriding By Tier
 
 `avatarOverridingByTier` : Switch on/off for override players' avatar by tier.
+
+_See also [How to change avatars by rating and tier](https://github.com/dapucita/haxbotron/wiki/How-to-change-avatars-by-rating-and-tier)._
