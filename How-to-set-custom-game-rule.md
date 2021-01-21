@@ -70,3 +70,5 @@ import { gameRule } from "./model/GameRules/preset/captain.rule";
 `captain.rule` is name of the game rule file.
 
 After that, build again for apply the changes.
+
+> npm run build
