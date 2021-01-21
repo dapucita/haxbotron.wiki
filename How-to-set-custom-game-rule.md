@@ -7,6 +7,7 @@ In this document, suppose that you will load built-in maps named as `gbhothuge` 
 
 _See also [How to load custom map](https://github.com/dapucita/haxbotron/wiki/How-to-load-custom-map)._
 
+## Step 1. Set the game rule
 Create your custom file(`*.rule.ts`) and edit:
 
 ```js
@@ -56,3 +57,16 @@ Enable `statsRecord` if you want to use ranking system and record players' stats
 Set your map file as `defaultMap` and `readyMap`. See also [How to load custom map](https://github.com/dapucita/haxbotron/wiki/How-to-load-custom-map).
 
 _`captain` is not supported yet._
+
+## Step 2. Load the game rule
+Open `bot.ts` and edit:
+
+```js
+...
+import { gameRule } from "./model/GameRules/preset/captain.rule";
+...
+```
+
+`captain.rule` is name of the game rule file.
+
+After that, build again for apply the changes.
