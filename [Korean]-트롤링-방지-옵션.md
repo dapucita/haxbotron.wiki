@@ -123,3 +123,5 @@ _이 옵션의 시간 단위는 밀리초(millisecs)가 아닌 초(secs)입니�
 ## 티어별 아바타 지정
 
 `avatarOverridingByTier` : 레이팅 티어에 따라 플레이어의 아바타를 덮어쓸 지 결정합니다.
+
+_이 옵션에 대해서는 [How to change avatars by rating and tier](https://github.com/dapucita/haxbotron/wiki/How-to-change-avatars-by-rating-and-tier)를 참고하세요._
