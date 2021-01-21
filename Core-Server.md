@@ -1,3 +1,7 @@
+Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wiki/%5BKorean%5D-Core-Server)
+
+***
+
 # Core Server
 - [How to Configure Initially](https://github.com/dapucita/haxbotron/wiki/How-to-Configure-Initially)
 - [How to launch via CLI](https://github.com/dapucita/haxbotron/wiki/How-to-launch-via-CLI)
