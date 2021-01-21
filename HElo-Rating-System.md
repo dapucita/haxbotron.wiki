@@ -59,3 +59,7 @@ Suppose that it is a 4v4 team competition and that one team has player A, B, C, 
 ## Other Features
 
 You can decide whether to override players' avatar with their own tier.
+
+See also:
+
+- [How to change avatars by rating and tier](https://github.com/dapucita/haxbotron/wiki/How-to-change-avatars-by-rating-and-tier)
