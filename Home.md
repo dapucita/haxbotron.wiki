@@ -27,6 +27,8 @@ So players can play in the game room powered by headless host.
 ## Other Links
 [HaxBall Headless Host API](https://github.com/haxball/haxball-issues/wiki/Headless-Host)
 
+[Haxball Headless Host Tutorial](https://github.com/dapucita/haxbotron/wiki/%5BKorean%5D-HaxBall-Headless-Host) for Korean
+
 [haxball-hotsmall-challenge](https://github.com/dapucita/haxball-hotsmall-challenge)
 
 ## Copyrights 
