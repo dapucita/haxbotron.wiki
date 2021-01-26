@@ -29,6 +29,15 @@ _This manual is written in Korean._
 ## 여러가지 문제 해결하기 (트윅)
 봇에 관련된 여러 문제를 해결하기 위해 `트윅(tweaks)` 부분을 설정할 수 있습니다.
 
+### 헤드리스 모드
+웹 브라우저 제어는 기본적으로 헤드리스(Headless) 모드로 이루어지지만, 디버그 등을 위해 이 옵션을 비활성화할 수 있습니다.
+
+비활성화하기 위해 `false`로 설정합니다.
+
+```Shell
+TWEAKS_HEADLESSMODE = false
+```
+
 ### 서버 환경에서 봇 구동하기 (Local IP WebRTC Anonymization)
 vps와 같은 서버 등의 환경에서 다른 플레이어가 방에 접속하지 못하는 문제가 발생할 수 있습니다.
 
