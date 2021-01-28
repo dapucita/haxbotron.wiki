@@ -93,3 +93,21 @@ Type Information about [Internal API for create new game room](https://github.co
 ```
 
 ### GameRule Type
+```js
+{
+    ruleName: String
+    ruleDescription: String 
+    requisite: {
+        minimumPlayers: Number
+        eachTeamPlayers: Number
+        timeLimit: Number
+        scoreLimit: Number
+        teamLock: Boolean
+    }
+    autoAdmin: Boolean
+    autoOperating: Boolean
+    statsRecord: Boolean
+    defaultMapName: String
+    readyMapName: String
+    customJSONOptions?: String
+}
