@@ -36,8 +36,8 @@ These APIs are used for initial configuration when the Core Server first runs.
 #### Request Body
 |Type|Description|Required|
 |--|--|--|
-|username|Plain text|Yes|
-|password|Plain text with 3-20 alphanum characters (not encrypted yet)|Yes|
+|username: string|Plain account name|Yes|
+|password: string|Plain account password with 3-20 alphanum characters (not encrypted yet)|Yes|
 
 #### Response
 |Status|Body|Description|
@@ -62,8 +62,8 @@ These APIs are used to authenticate internal APIs. These manage and validate `JW
 #### Request Body
 |Type|Description|Required|
 |--|--|--|
-|username|Plain text|Yes|
-|password|Plain text with 3-20 alphanum characters (not encrypted yet)|Yes|
+|username: string|Plain account name|Yes|
+|password: string|Plain account password with 3-20 alphanum characters (not encrypted yet)|Yes|
 
 #### Response
 |Status|Body|Description|
@@ -105,7 +105,7 @@ After logout succeeded, the `cookie` will be reset.
 After verified, `username` field in the `user` object from `JWT token` will be returned.
 
 ## 📦 Control Room APIs
-These APIs are used to manage and control the game rooms.
+These APIs are used to manage and control the game rooms. Login is required.
 
 ### 📦 Create new game room
 #### Request
@@ -120,18 +120,40 @@ These APIs are used to manage and control the game rooms.
 #### Response
 |Status|Body|Description|
 |--|--|--|
+|201||The game room is created successfully|
+|401||rejected|
+|409||Same game room `ruid` exists|
 
 #### Result
-New room will be created if same `ruid` doesn't exist already.
+New room will be created if same `ruid` doesn't exist.
 
 ### 📦 Close the game room
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
-|DELEET|/|Close the game room|
+|DELETE|/:ruid|Close the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||Closed the game room|
+|401||rejected|
+|404||No game room exists|
 
 ### 📦 Get a list of exist game rooms
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
 |GET|/|Get all list of exist game rooms|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`ruid`: string[]|List of exist game rooms|
+|401||rejected|
+|404||No game rooms exist|
