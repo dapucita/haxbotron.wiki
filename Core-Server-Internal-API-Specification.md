@@ -7,9 +7,9 @@
 |--|--|--|
 |v1|/api/v1/init|Init Configuration APIs|
 |v1|/api/v1/auth|JWT Auth APIs|
-|v1|/api/v1/room/:ruid|Control Room APIs(`:ruid` means room unique identifier)|
+|v1|/api/v1/room|Control Room APIs|
 
-## Init Configuration APIs
+## 🌱 Init Configuration APIs
 These APIs are used for initial configuration when the Core Server first runs.
 
 ### 🌱 Check if initialised
@@ -50,7 +50,7 @@ These APIs are used for initial configuration when the Core Server first runs.
 After configuration succeeded, new admin account will be created.
 
 
-## JWT Auth APIs
+## 🔑 JWT Auth APIs
 These APIs are used to authenticate internal APIs. These manage and validate `JWT token`.
 
 ### 🔑 Login
@@ -104,5 +104,34 @@ After logout succeeded, the `cookie` will be reset.
 #### Result
 After verified, `username` field in the `user` object from `JWT token` will be returned.
 
-## Control Room APIs
+## 📦 Control Room APIs
 These APIs are used to manage and control the game rooms.
+
+### 📦 Create new game room
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/|Create new game room|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+
+#### Result
+New room will be created if same `ruid` doesn't exist already.
+
+### 📦 Close the game room
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELEET|/|Close the game room|
+
+### 📦 Get a list of exist game rooms
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/|Get all list of exist game rooms|
