@@ -3,6 +3,7 @@ Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wi
 ***
 
 # Core Server
+## for Operators
 - [How to Configure Initially](https://github.com/dapucita/haxbotron/wiki/How-to-Configure-Initially)
 - [How to launch via CLI](https://github.com/dapucita/haxbotron/wiki/How-to-launch-via-CLI)
 - [Anti-Trolling options](https://github.com/dapucita/haxbotron/wiki/AntiTrolling-Options)
@@ -17,3 +18,7 @@ Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wi
 - [Colorset for Game Messages](https://github.com/dapucita/haxbotron/wiki/Colorset-for-Game-Messages)
 - [HElo Rating System](https://github.com/dapucita/haxbotron/wiki/HElo-Rating-System)
 - [Other Utilities](https://github.com/dapucita/haxbotron/wiki/Utilities-for-this-bot)
+
+## for Developers
+- [Internal API Specification](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification)
+- External API Specification
