@@ -115,6 +115,7 @@ These APIs are used to manage and control the game rooms. Login is required.
 
 #### Request Body
 |Type|Description|Required|
+|--|--|--|
 |ruid|`ruid` of new game room|Yes|
 |_config|configuration of game room|Yes|
 |settings|game room settings|Yes|
