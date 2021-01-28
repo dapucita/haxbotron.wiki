@@ -43,7 +43,7 @@ These APIs are used for initial configuration when the Core Server first runs.
 |Status|Body|Description|
 |--|--|--|
 |201||Configuration succeeded|
-|400||Configuration scheme is unfulfilled|
+|400||Configuration schema is unfulfilled|
 |405||Already done|
 
 #### Result
@@ -115,12 +115,17 @@ These APIs are used to manage and control the game rooms. Login is required.
 
 #### Request Body
 |Type|Description|Required|
-|--|--|--|
+|ruid|`ruid` of new game room|Yes|
+|_config|configuration of game room|Yes|
+|settings|game room settings|Yes|
+|rules|game operating rules|Yes|
+More information for each types are available in [here](https://github.com/dapucita/haxbotron/wiki/Room-Create-Internal-API-Types).
 
 #### Response
 |Status|Body|Description|
 |--|--|--|
 |201||The game room is created successfully|
+|400||Configuration schema is unfulfilled|
 |401||rejected|
 |409||Same game room `ruid` exists|
 
