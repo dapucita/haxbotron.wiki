@@ -198,6 +198,8 @@ New room will be created if same `ruid` doesn't exist.
 #### Response
 |Status|Body|Description|
 |--|--|--|
-|200|Player|Player information|
+|200|`Player` object|Player information|
 |401||rejected|
 |404||No exists|
+
+See more information about `Player` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-Player-Object).
