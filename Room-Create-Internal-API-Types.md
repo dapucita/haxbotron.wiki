@@ -125,7 +125,7 @@ Type Information about [Internal API for create new game room](https://github.co
         placement_match_chances: Number
         factor_k_placement: Number
         factor_k_normal: Number
-        facotr_k_replace: Number
+        factor_k_replace: Number
     }
     tier: {
         class_tier_1: Number
