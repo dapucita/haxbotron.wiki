@@ -112,6 +112,7 @@ Type Information about [Internal API for create new game room](https://github.co
     readyMapName: String
     customJSONOptions?: String
 }
+```
 
 ### HEloRating Type
 ```js
