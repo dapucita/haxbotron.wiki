@@ -13,6 +13,10 @@ Type Information about [Internal API for create new game room](https://github.co
 }
 ```
 
+
+***
+
+
 ### RoomConfig Type
 ```js
 {
