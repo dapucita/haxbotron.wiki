@@ -164,3 +164,40 @@ New room will be created if same `ruid` doesn't exist.
 |200|`ruid`: string[]|List of exist game rooms|
 |401||rejected|
 |404||No game rooms exist|
+
+### 📦 Get all list of online players
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/player|Get all list of online players in the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`id`: number[]|List of online players|
+|401||rejected|
+|404||No game rooms exist|
+
+### 📦 Get player's info
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/player/:id|Get info of the player in the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+|id|Target player's `id`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|Player|Player information|
+|401||rejected|
+|404||No exists|
