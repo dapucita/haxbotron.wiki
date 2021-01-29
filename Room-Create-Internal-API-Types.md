@@ -9,6 +9,7 @@ Type Information about [Internal API for create new game room](https://github.co
     _config: RoomConfig;
     settings: RoomSettings;
     rules: GameRule;
+    HElo: HEloRating;
 }
 ```
 
@@ -111,3 +112,39 @@ Type Information about [Internal API for create new game room](https://github.co
     readyMapName: String
     customJSONOptions?: String
 }
+
+### HEloRating Type
+```js
+{
+    factor: {
+        placement_match_chances: Number
+        factor_k_placement: Number
+        factor_k_normal: Number
+        facotr_k_replace: Number
+    }
+    tier: {
+        class_tier_1: Number
+        class_tier_2: Number
+        class_tier_3: Number
+        class_tier_4: Number
+        class_tier_5: Number
+        class_tier_6: Number
+        class_tier_7: Number
+        class_tier_8: Number
+        class_tier_9: Number
+    }
+    avatar: {
+        avatar_unknown: String
+        avatar_tier_new: String
+        avatar_tier_1: String
+        avatar_tier_2: String
+        avatar_tier_3: String
+        avatar_tier_4: String
+        avatar_tier_5: String
+        avatar_tier_6: String
+        avatar_tier_7: String
+        avatar_tier_8: String
+        avatar_tier_9: String
+    }
+}
+```
