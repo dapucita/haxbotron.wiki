@@ -8,6 +8,9 @@
 |v1|/api/v1/init|Init Configuration APIs|
 |v1|/api/v1/auth|JWT Auth APIs|
 |v1|/api/v1/room|Control Room APIs|
+|v1|/api/v1/system|Server Information APIs|
+
+***
 
 ## 🌱 Init Configuration APIs
 These APIs are used for initial configuration when the Core Server first runs.
@@ -49,6 +52,7 @@ These APIs are used for initial configuration when the Core Server first runs.
 #### Result
 After configuration succeeded, new admin account will be created.
 
+***
 
 ## 🔑 JWT Auth APIs
 These APIs are used to authenticate internal APIs. These manage and validate `JWT token`.
@@ -103,6 +107,8 @@ After logout succeeded, the `cookie` will be reset.
 
 #### Result
 After verified, `username` field in the `user` object from `JWT token` will be returned.
+
+***
 
 ## 📦 Control Room APIs
 These APIs are used to manage and control the game rooms. Login is required.
@@ -203,3 +209,22 @@ New room will be created if same `ruid` doesn't exist.
 |404||No exists|
 
 See more information about `Player` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-Player-Object).
+
+***
+
+## Server Information APIs
+These APIs are used for investigate server and system information. Login is required.
+
+### 📦 Get server information
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/|Get server and system information.|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`ServerInfo` Object|Server Information|
+|401||rejected|
+
+See more information about `ServerInfo` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-ServerInfo-Object).
