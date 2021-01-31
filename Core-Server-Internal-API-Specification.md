@@ -212,10 +212,10 @@ See more information about `Player` object in [here](https://github.com/dapucita
 
 ***
 
-## Server Information APIs
+## 🖥️ Server Information APIs
 These APIs are used for investigate server and system information. Login is required.
 
-### 📦 Get server information
+### 🖥️ Get server information
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
