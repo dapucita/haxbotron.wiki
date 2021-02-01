@@ -117,3 +117,9 @@ _The time unit for this option is seconds, not milliseconds._
 `avatarOverridingByTier` : Switch on/off for override players' avatar by tier.
 
 _See also [How to change avatars by rating and tier](https://github.com/dapucita/haxbotron/wiki/How-to-change-avatars-by-rating-and-tier)._
+
+## Limit Text Length
+
+`nicknameLengthLimit` : Length limitation of a player's nickname.
+
+`chatLengthLimit : Length limitation of a chat message.
