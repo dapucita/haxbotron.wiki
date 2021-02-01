@@ -20,6 +20,7 @@
 |Property|Type|Description|
 |--|--|--|
 |ruid|string|identify which room the message came from|
-|origin|string|message origins like `onPlayerJoin`, `onPlayerChat` event|
+|origin|string|log origins like `onPlayerJoin`, `onPlayerChat` event|
+|type|string|log type: `info`, `error`, `warn`|
 |message|string|log message|
 
