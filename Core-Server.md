@@ -21,4 +21,5 @@ Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wi
 
 ## for Developers
 - [Internal API Specification](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification)
+- [Internal Websocket Protocol](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-Websocket-Protocol-Specification)
 - External API Specification
