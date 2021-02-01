@@ -171,6 +171,19 @@ New room will be created if same `ruid` doesn't exist.
 |401||rejected|
 |404||No game rooms exist|
 
+### 📦 Get information of the game room
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid|Get information of the game room `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|{roomName: string, onlinePlayers: number}|Information of the game room|
+|401||rejected|
+|404||No game room exists|
+
 ### 📦 Get all list of online players
 #### Request
 |Method|Request URL|Description|
