@@ -122,4 +122,4 @@ _See also [How to change avatars by rating and tier](https://github.com/dapucita
 
 `nicknameLengthLimit` : Length limitation of a player's nickname.
 
-`chatLengthLimit : Length limitation of a chat message.
+`chatLengthLimit` : Length limitation of a chat message.
