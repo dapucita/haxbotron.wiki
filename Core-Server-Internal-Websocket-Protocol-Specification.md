@@ -20,5 +20,6 @@
 |Property|Type|Description|
 |--|--|--|
 |ruid|string|identify which room the message came from|
+|origin|string|message origins like `onPlayerJoin`, `onPlayerChat` event|
 |message|string|log message|
 
