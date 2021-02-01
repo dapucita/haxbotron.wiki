@@ -30,6 +30,7 @@
 |initialisation|initialisation of bot|
 |updateAdmins|change of a player's admin permission|
 |super|super admin player's action|
+|autoOperating|auto operating system|
 |onGamePause|In-game event|
 |onGameStart|In-game event||
 |onGameStop|In-game event|
