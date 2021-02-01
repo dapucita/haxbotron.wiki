@@ -27,7 +27,24 @@
 ### `origin` property
 |Origin Name|Description|
 |--|--|
-|||
-|||
-|||
-|||
+|onGamePause|In-game event|
+|onGameStartIn-game event||
+|onGameStop|In-game event|
+|onGameTick|In-game event|
+|onGameUnpause|In-game event|
+|onKickRateLimitSet|In-game event|
+|onPlayerActivity|In-game event|
+|onPlayerAdminChange|In-game event|
+|onPlayerBallKick|In-game event|
+|onPlayerChat|In-game event|
+|onPlayerJoin|In-game event|
+|onPlayerKicked|In-game event|
+|onPlayerLeave|In-game event|
+|onPlayerTeamChange|In-game event|
+|onPositionsReset|In-game event|
+|onRoomLink|In-game event|
+|onStadiumChange|In-game event|
+|onTeamGoal|In-game event|
+|onTeamVictory|In-game event|
+
+
