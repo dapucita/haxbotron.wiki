@@ -125,3 +125,10 @@ _이 옵션의 시간 단위는 밀리초(millisecs)가 아닌 초(secs)입니�
 `avatarOverridingByTier` : 레이팅 티어에 따라 플레이어의 아바타를 덮어쓸 지 결정합니다.
 
 _이 옵션에 대해서는 [How to change avatars by rating and tier](https://github.com/dapucita/haxbotron/wiki/How-to-change-avatars-by-rating-and-tier)를 참고하세요._
+
+# 텍스트의 글자수 제한
+`nicknameLengthLimit` : 닉네임의 글자수 제한을 결정합니다.
+
+`chatLengthLimit` : 채팅의 글자수 제한을 결정합니다.
+
+_헥스볼 게임에서 기본적으로 닉네임은 최대 25자, 채팅은 최대 140자까지 허용됩니다._
