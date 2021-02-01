@@ -24,3 +24,10 @@
 |type|string|log type: `info`, `error`, `warn`|
 |message|string|log message|
 
+### `origin` property
+|Origin Name|Description|
+|--|--|
+|||
+|||
+|||
+|||
