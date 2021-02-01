@@ -27,8 +27,11 @@
 ### `origin` property
 |Origin Name|Description|
 |--|--|
+|initialisation|initialisation of bot|
+|updateAdmins|change of a player's admin permission|
+|super|super admin player's action|
 |onGamePause|In-game event|
-|onGameStartIn-game event||
+|onGameStart|In-game event||
 |onGameStop|In-game event|
 |onGameTick|In-game event|
 |onGameUnpause|In-game event|
