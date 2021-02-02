@@ -1,4 +1,5 @@
 # DB Server
 ## for Operators
+[How to Backup DB](https://github.com/dapucita/haxbotron/wiki/How-to-Backup-DB)
 ## for Developers
 [REST API Specification](https://github.com/dapucita/haxbotron/wiki/DB-Server-REST-API-specification)
