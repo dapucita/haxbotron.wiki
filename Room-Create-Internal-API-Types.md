@@ -4,12 +4,11 @@ Type Information about [Internal API for create new game room](https://github.co
 ## Request Body Parameters
 ```js
 {
-    _LaunchDate: Date;
-    _RUID: String;
+    ruid: String;
     _config: RoomConfig;
     settings: RoomSettings;
     rules: GameRule;
-    HElo: HEloRating;
+    helo: HEloRating;
 }
 ```
 
