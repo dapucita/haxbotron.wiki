@@ -1,6 +1,8 @@
 # Room Create Internal API Parameter Types
 Type Information about [Internal API for create new game room](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-create-new-game-room).
 
+See also [Available built in maps name tags](https://github.com/dapucita/haxbotron/wiki/Available-built-in-maps-name-tags).
+
 ## Request Body Parameters
 ```js
 {
