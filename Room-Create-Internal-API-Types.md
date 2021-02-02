@@ -94,6 +94,9 @@ Type Information about [Internal API for create new game room](https://github.co
     guaranteedPlayingTimeSeconds: Number
 
     avatarOverridingByTier: Boolean
+
+    nicknameLengthLimit : Number
+    chatLengthLimit : Number
 }
 ```
 
