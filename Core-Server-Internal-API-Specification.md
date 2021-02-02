@@ -184,6 +184,21 @@ New room will be created if same `ruid` doesn't exist.
 |401||rejected|
 |404||No game room exists|
 
+### 📦 Get detail information of the game room
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/info|Get detail information of the game room `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`DetailRoomInfo` object|Detail information of the game room|
+|401||rejected|
+|404||No game room exists|
+
+See more information about `DetailRoomInfo` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-DetailRoomInfo-Object).
+
 ### 📦 Get all list of online players
 #### Request
 |Method|Request URL|Description|
