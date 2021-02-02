@@ -206,8 +206,8 @@ Type Information about [Internal API for create new game room](https://github.co
     "chatLengthLimit": 80
   },
   "rules": {
-    "ruleName": "testrule",
-    "ruleDescription": "test...",
+    "ruleName": "Auto Relay",
+    "ruleDescription": "default game rule by haxbotron",
     "requisite": {
       "minimumPlayers": 8,
       "eachTeamPlayers": 4,
@@ -219,7 +219,7 @@ Type Information about [Internal API for create new game room](https://github.co
     "autoOperating": true,
     "statsRecord": true,
     "defaultMapName": "gbhothuge",
-    "readyMapName": "gbhothuge"
+    "readyMapName": "gbtraining"
   },
   "helo": {
     "factor": {
