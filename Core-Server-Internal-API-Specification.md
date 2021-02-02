@@ -223,6 +223,30 @@ New room will be created if same `ruid` doesn't exist.
 
 See more information about `Player` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-Player-Object).
 
+### 📦 Broadcast (Send Message)
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/chat|Send chat message to the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|message|Text message|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|201||Broadcast completed|
+|401||Request body is unfulfilled|
+|401||Rejected|
+|404||No exists game room|
+
 ***
 
 ## 🖥️ Server Information APIs
