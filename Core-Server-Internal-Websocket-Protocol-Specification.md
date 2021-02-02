@@ -12,7 +12,16 @@
 ## 🖧 Handshake
 `JWT token` will be inserted in `access_token` field via the `http-only` cookie.
 
-## 🚪 Join/Left Event from Server
+## 🕹️ Game Room Create/Terminate Event from Server
+|Event Name|Description|Content|
+|--|--|--|
+|roomct|Create or Terminate notification|JSON|
+
+|Property|Type|Description|
+|--|--|--|
+|ruid|string|identify which room the notification came from|
+
+## 🚪 Player Join/Left Event from Server
 |Event Name|Description|Content|
 |--|--|--|
 |joinleft|Join or Left notification|JSON|
