@@ -126,6 +126,7 @@ These APIs are used to manage and control the game rooms. Login is required.
 |_config|configuration of game room|Yes|
 |settings|game room settings|Yes|
 |rules|game operating rules|Yes|
+|helo|rating and tier system configuration|Yes|
 
 More information for each types are available in [here](https://github.com/dapucita/haxbotron/wiki/Room-Create-Internal-API-Types).
 
