@@ -9,6 +9,7 @@
 |v1|/api/v1/auth|JWT Auth APIs|
 |v1|/api/v1/room|Control Room APIs|
 |v1|/api/v1/system|Server Information APIs|
+|v1|/api/v1/superadmin|Super Admin APIs|
 
 ***
 
@@ -281,3 +282,50 @@ These APIs are used for investigate server and system information. Login is requ
 |401||rejected|
 
 See more information about `ServerInfo` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-ServerInfo-Object).
+
+***
+
+## 🔐 Super Admin APIs
+These APIs are used for initial configuration when the Core Server first runs.
+
+### 🔐 Get all superadmin data
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid|Get all superadmin data from game room `:ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|{ `key`: String, `description`: String }[]||
+|404||no data|
+
+### 🔐 Register superadmin key
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid|Register superadmin key to game room `:ruid|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|`key`: string||Yes|
+|`description`: string||Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||created|
+|409||exists already|
+
+### 🔐 Delete superadmin key
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/:ruid/:key|Delete superadmin key `:key` from game room `:ruid|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||deleted|
+|404||not exists key|
