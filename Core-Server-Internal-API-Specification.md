@@ -316,7 +316,7 @@ These APIs are used for initial configuration when the Core Server first runs.
 |Status|Body|Description|
 |--|--|--|
 |204||created|
-|409||exists already|
+|400||failed|
 
 ### 🔐 Delete superadmin key
 #### Request
@@ -328,4 +328,4 @@ These APIs are used for initial configuration when the Core Server first runs.
 |Status|Body|Description|
 |--|--|--|
 |204||deleted|
-|404||not exists key|
+|400||failed|
