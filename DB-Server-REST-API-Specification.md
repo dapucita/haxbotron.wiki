@@ -230,6 +230,17 @@
 |204|||
 |400|error||
 
+### 🔑 Read All Super Admin Keys
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/superadmin|read all super admin keys|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|SuperAdminModel[]||
+|404|error||
+
 ### 🔑 Read Super Admin Key
 #### Request
 |Method|Request URL|Description|
