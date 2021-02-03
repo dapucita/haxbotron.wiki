@@ -3,9 +3,13 @@
 |--|--|--|
 |v1|/api/v1/:ruid|`:ruid` means room unique identifier.|
 
+You have to check `ruid` and `uid, `ruid` properties in result.
+
 ### PlayerModel Type
 |Name|Type|Description|
 |--|--|--|
+|uid|number|inserted by `db` server|
+|ruid|string|inserted by `db` server|
 |auth|string||
 |conn|string||
 |name|string||
@@ -29,6 +33,8 @@
 ### BanListModel Type
 |Name|Type|Description|
 |--|--|--|
+|uid|number|inserted by `db` server|
+|ruid|string|inserted by `db` server|
 |conn|string||
 |reason|string||
 |register|number||
@@ -37,6 +43,8 @@
 ### SuperAdminModel Type
 |Name|Type|Description|
 |--|--|--|
+|uid|number|inserted by `db` server|
+|ruid|string|inserted by `db` server|
 |key|string||
 |description|string||
 
