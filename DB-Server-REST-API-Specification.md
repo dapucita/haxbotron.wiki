@@ -5,10 +5,10 @@
 |v1|/api/v1/ruidlist|`RUIDList`|RUIDs list saved on DB.|
 |v1|/api/v1/room/:ruid|`Player`, `BanList`, `SuperAdmin`|Room Data APIs. `:ruid` means room unique identifier.|
 
-* [RUIDList APIs]()
-* [Player APIs]()
-* [BanList APIs]()
-* [SuperAdmin APIs]()
+* [RUIDList APIs](https://github.com/dapucita/haxbotron/wiki/DB-Server-REST-API-Specification#ruidlist-apis)
+* [Player APIs](https://github.com/dapucita/haxbotron/wiki/DB-Server-REST-API-Specification#player-apis)
+* [BanList APIs](https://github.com/dapucita/haxbotron/wiki/DB-Server-REST-API-Specification#banlist-apis)
+* [SuperAdmin APIs](https://github.com/dapucita/haxbotron/wiki/DB-Server-REST-API-Specification#superadmin-apis)
 
 ### PlayerModel Type
 |Name|Type|Description|
