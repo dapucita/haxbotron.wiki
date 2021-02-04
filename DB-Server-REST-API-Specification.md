@@ -65,8 +65,8 @@
 #### Response
 |Status|Body|Description|
 |--|--|--|
-|204|||
-|400|error||
+|200|{ `ruid`: String }[]|RUIDs list as object array|
+|404|error|Not found.|
 
 ***
 
