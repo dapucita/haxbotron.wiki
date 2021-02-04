@@ -7,3 +7,5 @@
 🤖 [Core Server](https://github.com/dapucita/haxbotron/wiki/Core-Server)
 
 💾 [DB Server](https://github.com/dapucita/haxbotron/wiki/DB-Server)
+
+⚡ [Advanced Steps]()
