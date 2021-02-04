@@ -12,12 +12,12 @@
 |v1|/api/v1/superadmin|Super Admin APIs|
 |v1|/api/v1/ruidlist|RUID List APIs|
 
-* [Init Configuration APIs]()
-* [JWT Auth APIs]()
-* [Control Room APIs]()
-* [Server Information APIs]()
-* [Super Admin APIs]()
-* [RUID List APIs]()
+* [Init Configuration APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-init-configuration-apis)
+* [JWT Auth APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-jwt-auth-apis)
+* [Control Room APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-control-room-apis)
+* [Server Information APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#%EF%B8%8F-server-information-apis)
+* [Super Admin APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-super-admin-apis)
+* [RUID List APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-ruid-list-apis)
 
 ***
 
