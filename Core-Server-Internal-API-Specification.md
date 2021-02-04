@@ -10,6 +10,14 @@
 |v1|/api/v1/room|Control Room APIs|
 |v1|/api/v1/system|Server Information APIs|
 |v1|/api/v1/superadmin|Super Admin APIs|
+|v1|/api/v1/ruidlist|RUID List APIs|
+
+* [Init Configuration APIs]()
+* [JWT Auth APIs]()
+* [Control Room APIs]()
+* [Server Information APIs]()
+* [Super Admin APIs]()
+* [RUID List APIs]()
 
 ***
 
@@ -286,7 +294,7 @@ See more information about `ServerInfo` object in [here](https://github.com/dapu
 ***
 
 ## 🔐 Super Admin APIs
-These APIs are used for initial configuration when the Core Server first runs.
+These APIs are for CRUD Superadmin key. Login is required.
 
 ### 🔐 Get all superadmin data
 #### Request
@@ -329,3 +337,25 @@ These APIs are used for initial configuration when the Core Server first runs.
 |--|--|--|
 |204||deleted|
 |400||failed|
+
+***
+## 📜 RUID List APIs
+These APIs are for get RUIDs list saved on DB server. Login is required.
+
+### 📜 Get all RUIDs list
+_This API will return all RUIDs list, not online rooms' RUIDs._
+
+_So it also returns all RUIDs that were previously used._
+
+_In order for a RUID to be saved, at least one player must have accessed that game room._
+
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/|Get all RUID list saved on DB server|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|{ `ruid`: String }[]|Exist RUIDs on DB server|
+|404||no data|
