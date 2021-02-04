@@ -1,7 +1,14 @@
 # DB Server REST API Specification
-|API Version|Root URL|Description|
-|--|--|--|
-|v1|/api/v1/:ruid|`:ruid` means room unique identifier.|
+### APIs List
+|API Version|Root URL|Support APIs|Description|
+|--|--|--|--|
+|v1|/api/v1/ruidlist|`RUIDList`|RUIDs list saved on DB.|
+|v1|/api/v1/room/:ruid|`Player`, `BanList`, `SuperAdmin`|Room Data APIs. `:ruid` means room unique identifier.|
+
+* [RUIDList APIs]()
+* [Player APIs]()
+* [BanList APIs]()
+* [SuperAdmin APIs]()
 
 ### PlayerModel Type
 |Name|Type|Description|
@@ -48,7 +55,22 @@
 
 ***
 
-## Player
+## RUIDList APIs
+### 📜 Read RUIDs
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/|Get exist all RUIDs list on DB.|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204|||
+|400|error||
+
+***
+
+## Player APIs
 ### ⛹️ Create Player
 #### Request
 |Method|Request URL|Description|
@@ -133,7 +155,7 @@
 
 ***
 
-## BanList
+## BanList APIs
 ### 🚫 Create Ban List
 #### Request
 |Method|Request URL|Description|
@@ -218,7 +240,7 @@
 
 ***
 
-## SuperAdmin
+## SuperAdmin APIs
 ### 🔑 Create Super Admin Key
 #### Request
 |Method|Request URL|Description|
@@ -278,3 +300,4 @@
 |--|--|--|
 |204|||
 |404|error||
+
