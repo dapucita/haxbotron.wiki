@@ -10,7 +10,7 @@ If you build Haxbotron at low-spec computer, it may not be smooth.
 
 In particular, remote server may lack CPU and memory performance for build the application.
 
-In that case, build from your local computer and upload only the build results to the remote server.
+In that case, build from your local computer and upload only the build results(`core/out`, `core/public/out`, `db/out`) to the remote server.
 
 ### Build each server separately
 > [haxbotron/] npm run quick:build
