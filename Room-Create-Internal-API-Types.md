@@ -11,6 +11,7 @@ See also [Available built in maps name tags](https://github.com/dapucita/haxbotr
     settings: RoomSettings;
     rules: GameRule;
     helo: HEloRating;
+    commands: GameCommands;
 }
 ```
 
@@ -158,6 +159,59 @@ See also [Available built in maps name tags](https://github.com/dapucita/haxbotr
 }
 ```
 
+### GameCommands Type
+```js
+{
+    _commandPrefix: string
+
+    _helpManabout: string
+    _helpManafk: string
+    _helpManfreeze: string
+    _helpManhelp: string
+    _helpManlist: string
+    _helpManmute: string
+    _helpManposs: string
+    _helpManscout: string
+    _helpManstats: string
+    _helpManstatsreset: string
+    _helpManstreak: string
+    _helpManvote: string
+    _helpMantier: string
+    _helpMansuper: string
+    _helpManadmin: string
+
+    _listSubafk: string
+    _listSubmute: string
+    _listSubred: string
+    _listSubblue: string
+    _listSubspec: string
+
+    _superSublogin: string
+    _superSublogout: string
+    _superSubthor: string
+    _superSubthordeprive: string
+    _superSubkick: string
+    _superSubban: string
+
+    _disabledCommandList?: string[]
+
+    about: string
+    afk: string
+    freeze: string
+    help: string
+    list: string
+    mute: string
+    poss: string
+    scout: string
+    stats: string
+    statsreset: string
+    streak: string
+    super: string
+    vote: string
+    tier: string
+}
+```
+
 ***
 
 # Recommended Configurations
@@ -254,6 +308,53 @@ See also [Available built in maps name tags](https://github.com/dapucita/haxbotr
       "avatar_tier_8": "🏆",
       "avatar_tier_9": "👑"
     }
+  },
+  "commands": {
+    "_commandPrefix": "!",
+    "_helpManabout": "about",
+    "_helpManafk": "afk",
+    "_helpManfreeze": "freeze",
+    "_helpManhelp": "help",
+    "_helpManlist": "list",
+    "_helpManmute": "mute",
+    "_helpManposs": "poss",
+    "_helpManscout": "scout",
+    "_helpManstats": "stats",
+    "_helpManstatsreset": "statsreset",
+    "_helpManstreak": "streak",
+    "_helpManvote": "vote",
+    "_helpMantier": "tier",
+    "_helpMansuper": "super",
+    "_helpManadmin": "admin",
+    "_listSubafk": "afk",
+    "_listSubmute": "mute",
+    "_listSubred": "red",
+    "_listSubblue": "blue",
+    "_listSubspec": "spec",
+    "_superSublogin": "login",
+    "_superSublogout": "logout",
+    "_superSubthor": "thor",
+    "_superSubthordeprive": "deprive",
+    "_superSubkick": "kick",
+    "_superSubban": "ban",
+    "_disabledCommandList": [
+      "sampledisabledcommandname1",
+      "sampledisabledcommandname2"
+    ],
+    "about": "about",
+    "afk": "afk",
+    "freeze": "freeze",
+    "help": "help",
+    "list": "list",
+    "mute": "mute",
+    "poss": "poss",
+    "scout": "scout",
+    "stats": "stats",
+    "statsreset": "statsreset",
+    "streak": "streak",
+    "super": "super",
+    "vote": "vote",
+    "tier": "tier"
   }
 }
 ```
