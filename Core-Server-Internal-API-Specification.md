@@ -343,7 +343,7 @@ These APIs are for CRUD Superadmin key. Login is required.
 These APIs are for get RUIDs list saved on DB server. Login is required.
 
 ### 📜 Get all RUIDs list
-_This API will return all RUIDs list, not online rooms' RUIDs._
+_This API will return all RUIDs list, not only online rooms' RUIDs._
 
 _So it also returns all RUIDs that were previously used._
 
