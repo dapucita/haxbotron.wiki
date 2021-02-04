@@ -8,4 +8,4 @@
 
 💾 [DB Server](https://github.com/dapucita/haxbotron/wiki/DB-Server)
 
-⚡ [Advanced Steps]()
+⚡ [Advanced Steps](https://github.com/dapucita/haxbotron/wiki/Advanced-Steps)
