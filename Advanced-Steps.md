@@ -6,7 +6,11 @@ Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wi
 If you want to manage your server in advanced steps, refer to this document.
 
 ## 🖥️ Separate Servers
-- Set `.env` file in `core` and `db` directory
+The `core` server and `db` server can be operated in different locations.
+
+If the servers run from different remote locations, you have to set the IP address and port number for each server.
+
+Set .`env` file in `core` and `db` server directory.
 
 ## 💽 Build Servers
 ### Separate build environment from execution server
@@ -28,5 +32,6 @@ If you need to build only one server, use the 'npm run build' command instead of
 > [haxbotron/db/] npm run build
 
 ## 🚨 Enhance Security
-- Set firewall
-- Set `.env` file in `core` and `db` directory
+1. Set firewall. If you are using a server hosting service, the network settings provided as a web management tool will also help.
+
+2. Set `.env` file in `core` and `db` server directory to change the default port number and set an IP addresses whitelist.
