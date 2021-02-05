@@ -6,7 +6,7 @@ Also, `Korean(한국어) and `English` and ` translations are provided by defaul
 
 `Haxbotron` uses `resources/strings.ts` file as default, so you have to edit that file if you want to translate them.
 
-`strings.en.ts` file is provided as sample file.
+`strings.sample.en.ts` file is provided as sample file.
 
 Open `strings.en.ts` and copy the contents, and then paste them in `strings.ts`.
 
