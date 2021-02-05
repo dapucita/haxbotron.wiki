@@ -1,3 +1,5 @@
+Language : English, [Korean(한국어)]()
+***
 # How to set DB Server
 You can configure some initial settings for `db` server.
 
