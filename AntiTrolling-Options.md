@@ -1,9 +1,7 @@
 Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wiki/%5BKorean%5D-%ED%8A%B8%EB%A1%A4%EB%A7%81-%EB%B0%A9%EC%A7%80-%EC%98%B5%EC%85%98)
 ***
 # AntiTrolling Options
-You can decide whether to use these features by modifying the `resources/settings.json` file.
-
-If the file has been modified, you have to command `npm run build` in command-line once again to reflect it completely.
+You can decide whether to use these features by modifying the `Bot Settings` section in the `Web-based Management System`.
 
 _Notice that 1000 milliseconds are equivalent to 1 second._
 
