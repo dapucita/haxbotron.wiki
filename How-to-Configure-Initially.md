@@ -31,7 +31,9 @@ If the bot makes some errors after configure `.env` file, you'd better to check 
 ### Port Number
 You can manually set the port number of the `core` server by setting `SERVER_PORT`. (default `12001`)
 
-```ShellSERVER_PORT = 12001
+```Shell
+SERVER_PORT = 12001
+```
 
 _If the `core` server is `127.0.0.1` and you set the port number as `12345`, you can use `Web-based Management System` by connect to `127.0.0.1:12345`.
 
@@ -75,6 +77,8 @@ SERVER_CONN_DB_HOST = "127.0.0.1"
 SERVER_CONN_DB_PORT = "13000"
 SERVER_CONN_DB_APIVER = "v1"
 ```
+
+If you set like these, you will be connected to the `db` server located at `127.0.0.1:13000`.
 
 ***
 
