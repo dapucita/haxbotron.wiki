@@ -1,4 +1,4 @@
-Language : English, [Korean(한국어)]()
+Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wiki/DB%EC%84%9C%EB%B2%84-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 ***
 # How to set DB Server
 You can configure some initial settings for `db` server.
