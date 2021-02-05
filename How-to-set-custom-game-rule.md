@@ -31,3 +31,9 @@ Edit each of textfields boxes.
 `Default Map Name`: name of default map (for game mode)
 
 `Ready Map Name`: name of training map (for ready mode)
+
+## See also
+- [Available built-in maps name tags](https://github.com/dapucita/haxbotron/wiki/Available-built-in-maps-name-tags)
+
+- [How to load custom map](https://github.com/dapucita/haxbotron/wiki/How-to-load-custom-map)
+
