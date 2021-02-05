@@ -1,3 +1,6 @@
+_This document is outdated. Please visit our Discord._
+
+
 # How to load custom map
 You can use built-in maps and other custom maps.
 
