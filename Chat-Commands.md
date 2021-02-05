@@ -14,7 +14,7 @@ If you(the player) type a command by chat...
 
 `!about` shows you simple inforamtion of the bot running now.
 
-`!list TEAM` shows you that team's player list. (string red/blue/spec/afk)
+`!list TEAM` shows you that team's player list. (string red/blue/spec/afk/mute)
 
 `!stats` shows your statistical information.
 
@@ -25,6 +25,10 @@ If you(the player) type a command by chat...
 `!streak` shows you which team is being on a winning streak.
 
 `!poss` shows you possessions rate of both Read and Blue team.
+
+`!tier` shows information about tier and rating system.
+
+`!scout` shows customed Pythagorean expectation of winning.
 
 `!vote` shows the voting status.
 
