@@ -8,4 +8,7 @@
 
 ***
 
-See also `core/lib/stadiumLoader.ts` file and `core/lib/stadium` directory.
+## See also
+- `core/lib/stadiumLoader.ts` file and `core/lib/stadium` directory.
+
+- [How to load custom map](https://github.com/dapucita/haxbotron/wiki/How-to-load-custom-map)
