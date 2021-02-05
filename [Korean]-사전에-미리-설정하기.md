@@ -32,7 +32,9 @@ _This manual is written in Korean._
 ### 헤드리스 모드
 웹 브라우저 제어는 기본적으로 헤드리스(Headless) 모드로 이루어지지만, 디버그 등을 위해 이 옵션을 비활성화할 수 있습니다.
 
-비활성화하기 위해 `false`로 설정합니다.
+GUI가 지원되지 않는 서버 등의 환경에서는 이 옵션을 비활성화하면 서버가 제대로 구동되지 않을 수 있습니다.
+
+비활성화하기 위해서는 `false`로 설정합니다.
 
 ```Shell
 TWEAKS_HEADLESSMODE = false
@@ -41,7 +43,7 @@ TWEAKS_HEADLESSMODE = false
 ### 서버 환경에서 봇 구동하기 (Local IP WebRTC Anonymization)
 vps와 같은 서버 등의 환경에서 다른 플레이어가 방에 접속하지 못하는 문제가 발생할 수 있습니다.
 
-이 경우 이 옵션을 비활성화하면 접속이 가능할 수 있습니다. 비활성화하기 위해 `false`로 설정합니다.
+이 경우 이 옵션을 비활성화하면 접속이 가능할 수 있습니다. 비활성화하기 위해서는 `false`로 설정합니다.
 
 ```Shell
 TWEAKS_WEBRTCANOYM = false
@@ -50,7 +52,9 @@ TWEAKS_WEBRTCANOYM = false
 ### 방의 위치정보 고치기 (GeoLocation)
 게임 목록에 표시되는 방의 국가(국기)와 거리가 실제와 다르게 표시된다면 이 옵션을 활성화하여 조정할 수 있습니다.
 
-활성화하기 위해 `true`로 설정하며, `CODE`는 국가 코드, `LAT`은 위도, `LON`은 경도를 기입합니다.
+활성화하기 위해서는 `true`로 설정하며, `CODE`에 국가 코드, `LAT`에 위도, `LON`에 경도를 기입합니다.
+
+위치정보에 대해서는 `구글 맵` 등을 참고하세요.
 
 ```Shell
 TWEAKS_GEOLOCATIONOVERRIDE = true
