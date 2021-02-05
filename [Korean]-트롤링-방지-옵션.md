@@ -3,9 +3,7 @@ Language : [English](https://github.com/dapucita/haxbotron/wiki/AntiTrolling-Opt
 _This manual is written in Korean._
 ***
 # 트롤링 방지 옵션
-`resources/settings.json` 파일을 수정해 옵션을 켜고 끌 수 있으며, 세부사항도 조정할 수 있습니다.
-
-설정을 고쳤으면 `npm run build` 명령어를 사용하여 다시 빌드하여야 합니다.
+`웹 기반 관리 시스템` 상의 `Bot Settings` 섹션을 수정하여 옵션을 켜고 끌 수 있으며, 세부사항도 조정할 수 있습니다.
 
 _설정에서의 시간 단위는 밀리초이며 1000밀리초는 1초에 해당합니다. 오차가 발생할 수 있습니다._
 
