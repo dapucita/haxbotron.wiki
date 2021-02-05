@@ -8,6 +8,7 @@
     _settings: RoomSettings
     _rules: GameRule
     _HElo: HEloRating
+    _commands: GameCommands
 }
 ```
-See [this document](https://github.com/dapucita/haxbotron/wiki/Room-Create-Internal-API-Types#roomconfig-type) about `RoomConfig`, `RoomSettings`, `GameRule`, `HEloRating` types.
+See [this document](https://github.com/dapucita/haxbotron/wiki/Room-Create-Internal-API-Types#roomconfig-type) about `RoomConfig`, `RoomSettings`, `GameRule`, `HEloRating`, `GameCommands` types.
