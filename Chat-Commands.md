@@ -16,7 +16,7 @@ If you(the player) type a command by chat...
 
 `!list TEAM` shows you that team's player list. (string red/blue/spec/afk)
 
-`!stats` shows all players your statistical information.
+`!stats` shows your statistical information.
 
 `!stats #ID` shows you statistical information of the player whose id is ID.
 
