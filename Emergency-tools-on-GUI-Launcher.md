@@ -1,3 +1,5 @@
+_THESE FEATURES ARE DEPRECATED AND WILL BE DELETED IN THE FUTURE._
+
 # Emergency tools on GUI Launcher
 You can use some tools for emergency on the devtools console in the puppeteer.
 
