@@ -1,3 +1,5 @@
+Language : English, Korean(한국어)
+
 # Chat Commands available in Game
 Any players can command via chat on the game. Available commands are depends on player's hierarchy level.
 
@@ -12,7 +14,7 @@ If you(the player) type a command by chat...
 
 `!about` shows you simple inforamtion of the bot running now.
 
-`!list TEAM` shows you that team's player list. (string red/blue/spec)
+`!list TEAM` shows you that team's player list. (string red/blue/spec/afk)
 
 `!stats` shows all players your statistical information.
 
