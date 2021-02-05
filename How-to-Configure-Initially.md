@@ -28,13 +28,20 @@ If the bot makes some errors after configure `.env` file, you'd better to check 
 You can set some tweaks options to fix various problems with the bot.
 
 ### Headless Mode
-If you want to open the browser as non-headless mode, disable this option. Set as 'false' for disable this option.
+If you want to open the browser as non-headless mode, disable this option.
+
+In environments such as servers where the GUI is not supported, disabling this option might prevent the server from running properly.
+
+Set as 'false' for disable this option.
+
 ```Shell
 TWEAKS_HEADLESSMODE = false
 ```
 
 ### Local IP WebRTC Anonymization
-If you are suffering connection problem with vps server, disable this option. Set as `false` for disable this option.
+If you are suffering connection problem with vps server, disable this option.
+
+Set as `false` for disable this option.
 
 ```Shell
 TWEAKS_WEBRTCANOYM = false
