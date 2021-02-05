@@ -2,7 +2,7 @@ Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wi
 
 ***
 
-_This manual is written in English and based on v0.3.4._
+_This manual is written in English and based on v0.4.0._
 # Getting Started
 Welcome to start with `Haxbotron`!
 
@@ -18,100 +18,117 @@ You have to install `Node.js` first.
 
 _`Node.js` is a `JavaScript` runtime built on `Chrome V8` JavaScript engine._
 
-![](https://user-images.githubusercontent.com/45658904/63106221-58242a00-bfbd-11e9-960d-d88829a73d09.PNG)
+![0-1](https://user-images.githubusercontent.com/45658904/106989429-800cdc00-67b5-11eb-87ea-1b587694cd92.PNG)
 
 Download `Node.js LTS`(10.x, 14.x and so on) version from [Node.js Website](https://nodejs.org/ko/) and install it.
 
 ## Step 2. Download and Uncompress
 To download `Haxbotron` source code, first go to our [main page](https://github.com/dapucita/haxbotron) and open the `Release` item on the right side menu.
 
-![](https://user-images.githubusercontent.com/45658904/100192791-e95eac00-2f35-11eb-88d1-cf1cba6c2305.PNG)
+![0-2](https://user-images.githubusercontent.com/45658904/106989433-8307cc80-67b5-11eb-954c-8e0e7f1b9ab5.PNG)
 
 Then download the compressed file of the version you want and uncompress it to the appropriate location.
 
 You can unzip in any path but I recommend you choose simple name for start the bot quickly.
 
-_Directory path in example : `c:\haxbotron-master`_
+![0-3](https://user-images.githubusercontent.com/45658904/106989441-869b5380-67b5-11eb-9742-b8d668816410.PNG)
+
+_Directory path in example : `C:\haxbotron`_
 
 ## Step 3. Open Command Line and Move Path
-![](https://user-images.githubusercontent.com/45658904/63106321-87d33200-bfbd-11e9-8cad-fd1e7465c317.PNG)
+![0-4](https://user-images.githubusercontent.com/45658904/106989841-6029e800-67b6-11eb-9f8f-b619f4e5e5ba.PNG)
 
 Open Command Line(cmd) and command for move the directory path.
 
-> cd c:\haxbotron-master
+> cd c:\haxbotron
 
 _If you unzipped it into other drive like D:, E:, you need to move drive path first by D: or E:._
 
-You can find two important directories in your path: `core` for main Game Server and `db` for DB Server.
+_You can find two important directories in your path: `core` for main Game Server and `db` for DB Server._
 
 ## Step 4. Install Packages and Build
 You have to install packages for `core` and `db` server, and build them.
 
-First, go to the `core` directory and install the necessary packages.
+Now let's use `Quick Commands` for install and build.
 
-You can build `core` after install those packages.
+> npm run quick:install
 
-> cd core
+> npm run quick:build
 
-> npm install
-
-> npm run build
-
-After that, move the path again and install the necessary packages for `db`.
-
-You can build `db` after install those packages.
-
-> cd ..
-
-> cd db
-
-> npm install
-
-> npm run build
+_You'd better to refer [this document](https://github.com/dapucita/haxbotron/wiki/Advanced-Steps) if you have some problems on build step._
 
 ## Step 5. Launch Servers
-You are in the `db` directory now. It's time to launch `db` and `core` server.
+It's time to launch `db` and `core` server. 
 
-First, let's start `db` server.
+Type this command:
 
-> npm start
+> npm run quick:start:db
 
-Now your `db` server has started.
+Open another window and type command:
 
-It's not over yet. You have to launch `core` server. That server is main game server.
+> npm run quick:start:core
 
-> cd ..
+Congratulations! Almost done.
 
-> cd core
+_Do not close these windows when you are running the servers._
 
-> npm start
-
-Congratulations! The `core` server has also started. You can see that the GUI launcher has run.
-
-_If you want to launch the bot on the console instead of GUI launcher, you can use [CLI Launcher](https://github.com/dapucita/haxbotron/wiki/How-to-launch-via-CLI)._
-
-## Step 6. Startup Settings
+## Step 6. Manage Server
 You started your servers, but you haven't opened a game room yet.
 
-You need to obtain `Headless Token` for to be authorized to host your room.
+First, open your web browser and connect to `127.0.0.1:12001` for `Web-based Management System`.
 
-You can get the token from [here](https://www.haxball.com/headlesstoken).
+_`Internet Explorer` is not recommended._
 
-![](https://user-images.githubusercontent.com/45658904/63107595-324c5480-bfc0-11e9-963a-37ec839ac142.PNG)
+![1](https://user-images.githubusercontent.com/45658904/106989446-8733ea00-67b5-11eb-8019-58ae42713545.PNG)
 
-> Token obtained: "abcdefghijklmnopqrstuvwxyz"
+You have to create your own `administrative account`. Click `Installation`.
 
-Copy the string without double quotation and paste it into the input box.
+![2](https://user-images.githubusercontent.com/45658904/106989448-87cc8080-67b5-11eb-8e97-8132eda1c203.PNG)
 
-![](https://user-images.githubusercontent.com/45658904/63109573-80635700-bfc4-11e9-9692-1ac0a0c68c51.PNG)
+_`Administrative account` is not ingame superadmin. Do not share `administrative account` with other people._
 
-Delete password for other players could enter the room without password.
+![3](https://user-images.githubusercontent.com/45658904/106989450-88651700-67b5-11eb-8c22-c7066f284a6e.PNG)
 
-Stay the public checkbox for your room could be seen on the room list.
+Once the `administrator account` has been created, you will be automatically redirected to the administration page.
 
-Click the Run button if you are ready.
+Click `Room List` menu to check the rooms' list.
 
-You can get the room link in a few seconds, or try it again.
+![4](https://user-images.githubusercontent.com/45658904/106989451-88651700-67b5-11eb-9542-fdac067207fe.PNG)
 
-DO NOT CLOSE the Command Line window during operating the room.
+You can open a new room by clicking `Create New Room` on the side menu.
+
+![5](https://user-images.githubusercontent.com/45658904/106989453-88fdad80-67b5-11eb-8267-b78476199679.PNG)
+
+When you open a new room, you need your own `RUID` and `Auth Token`.
+
+`RUID` (Room Unique Identifier) is an identifier that distinguishes each room.
+
+_`RUID` already in use should not be reused._
+
+The 'Auth Token` is necessary to open the room, and the `Haxball Headless Host` issues it.
+
+Click the button next to the textfield to get it issued.
+
+> Token obtained: "`This is Auth Token`"
+
+_Do not reuse `Auth Token` that is already in use. The `Auth Token` expires after a certain period of time, so get it issued again._
+
+You can change other settings to suit your needs. Read the documents on the wiki.
+
+If you have filled the form properly, the room will open well. Check it out!
+
+`Web-based Management System` can be turned on and off freely.
+
+However, if you turn off the 'core' server and 'db' server, the bot will stop, so do not shut it down while using it.
+
+## Next Steps
+If you followed those above steps, the servers will be set as the default settings.
+
+Read the following documents to enhance security and set up details.
+
+- [How to Configure Initially](https://github.com/dapucita/haxbotron/wiki/How-to-Configure-Initially)
+- [Advanced Steps](https://github.com/dapucita/haxbotron/wiki/Advanced-Steps)
+- Detail room configuration
+- Add map files
+- Translation
 
