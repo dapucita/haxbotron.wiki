@@ -8,7 +8,7 @@ You don't have to build(compile) again after configure, so it is very convenient
 
 *Tweaks settings in previous versions are also integrated into this way.*
 
-## How to set
+### How to set
 First create `.env` file into the directory where `game server(core) is located.
 
 After create the file, open and edit by text editor and save it.
@@ -24,7 +24,61 @@ Especially it is recommended to be careful not to leak it out if important infor
 
 If the bot makes some errors after configure `.env` file, you'd better to check again the correct format.
 
-## Tweaks for slove problems
+***
+
+## Control server access
+
+### Port Number
+You can manually set the port number of the `core` server by setting `SERVER_PORT`. (default `12001`)
+
+```ShellSERVER_PORT = 12001
+
+_If the `core` server is `127.0.0.1` and you set the port number as `12345`, you can use `Web-based Management System` by connect to `127.0.0.1:12345`.
+
+### IP Address Whitelist
+You can set `SERVER_WHITELIST_IP` to specify the IP addresses to allow access to the `core` server.
+
+```Shell
+SERVER_WHITELIST_IP = "::ffff:127.0.0.1,127.0.0.1"
+```
+
+The IP addresses are separated by comma (,). The clients not on this list cannot access the `core` server.
+
+***
+
+## Configure management system
+
+### JWT Secret Key
+You can set up `JWT_SECRET` to replace the JWT secret key used for account authentication logic.
+
+```Shell
+JWT_SECRET = "key here"
+```
+
+_Do not share this key with other people._
+
+***
+
+## Connect with servers
+
+### DB Server Connection
+You can connect to the `db` server by setting up `SERVER_CONN_DB_HOST`, `SERVER_CONN_DB_PORT`, `SERVER_CONN_DB_APIVER`.
+
+Set `SERVER_CONN_DB_HOST` to specify the IP address of the remote location where the `db` server is located.
+
+Set `SERVER_CONN_DB_PORT` to specify the port number of the `db` server located at a remote location.
+
+Set `SERVER_CONN_DB_APIVER` to specify the version of the API to use.
+
+```Shell
+SERVER_CONN_DB_HOST = "127.0.0.1"
+SERVER_CONN_DB_PORT = "13000"
+SERVER_CONN_DB_APIVER = "v1"
+```
+
+***
+
+## Tweaks for solve problems
 You can set some tweaks options to fix various problems with the bot.
 
 ### Headless Mode
