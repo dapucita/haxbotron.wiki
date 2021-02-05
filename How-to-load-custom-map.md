@@ -1,42 +1,31 @@
 _This document is outdated. Please visit our Discord._
 
+# How to load custom maps
+First, you have to create `*.hbs.ts` file in `core/lib/stadium` directory.
 
-# How to load custom map
-You can use built-in maps and other custom maps.
-
-In this document, suppose that you will load built-in maps named as `gbhothuge` and `gbtraining`.
-
-Open your game rule file(`*.rule.ts`) and edit:
-
-```js
-...
-import * as gbhothuge from "../../../resources/stadium/gbhothuge.hbs";
-import * as gbtraining from "../../../resources/stadium/gbtraining.hbs";
-...
-export var gameRule: GameRule = {
-    ...,
-    defaultMap: gbhothuge.stadiumText,
-    readyMap: gbtraining.stadiumText
-}
-```
-
-Load map files with `import` and then, set `defaultMap` and `readyMap`.
-
-You have to build again for apply changes.
-
-> npm run build
-
-## Use external maps
-You can also use external maps, not built-in.
-
-First, you have to create `*.hbs.ts` file in `resources\stadium` directory.
-
-Open your new stadium map file and edit:
-
-```js
+Copy and Paste map data into the `*.hbs.ts` file.
+```ts
 export var stadiumText: string = `
-    [paste here .hbs haxball map file]
+{
+  [YOUR MAP DATA HERE]
+}
 `
 ```
 
-After that, set the game rule file and build again.
+Open `core/lib/stadiumLoader.ts` file and edit:
+```ts
+import * as [MAP NAME] from "./stadium/[YOUR MAP FILE NAME].hbs"
+...
+    case '[MAP NAME]':
+        return [MAP NAME].stadiumText;
+...
+```
+
+You have to build again for apply changes.
+
+> [haxbotron/core] npm run build
+
+## Use custom maps
+Open `Create new room` page in the `Web-based Management System` and find `Game Rules` section.
+
+After that, edit `Default Map Name` and `Ready Map Name` textfield.
