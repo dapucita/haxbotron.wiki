@@ -1,8 +1,8 @@
 # How to disable some game commands
 
-You can disable certain commands by edit `resources/command.json`.
+You can disable certain commands by edit `Game Commands` section in the Web-based Management System.
 
-Open `resources/command.json` and find `_disabledCommandList` part.
+Open `Create new room` page and find `_disabledCommandList` part in the `Game Commands` section.
 
 ```
 "_disabledCommandList": [
@@ -20,9 +20,4 @@ For example, you can disable `!afk`, `!stats` and `!statsreset` commands like th
     ,"stats"
     ,"statsreset"
 ],
-```
-
-You have to save this file and build again if you changed disabled list.
-```
-npm run build
 ```
