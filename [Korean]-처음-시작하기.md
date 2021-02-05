@@ -2,7 +2,8 @@ Language : [English](https://github.com/dapucita/haxbotron/wiki/Getting-Started)
 
 ***
 
-_이 문서는 0.3.4 버전을 기준으로 작성되었습니다._
+_이 문서는 0.4.0 버전을 기준으로 작성되었습니다._
+
 # 처음 시작하기
 `Haxbotron`를 선택하신 것을 환영합니다.
 
@@ -18,103 +19,129 @@ _이 문서는 `Windows 10 64bit` 환경을 가정하여 설명할 것입니다.
 
 _`Node.js`는 `Chrome V8` 엔진을 사용하는 `Javascript` 런타임입니다._
 
-![](https://user-images.githubusercontent.com/45658904/63106221-58242a00-bfbd-11e9-960d-d88829a73d09.PNG)
+![0-1](https://user-images.githubusercontent.com/45658904/106989429-800cdc00-67b5-11eb-87ea-1b587694cd92.PNG)
 
 [Node.js 홈페이지](https://nodejs.org/ko/)에 접속하여 LTS 버전(10.x, 14.x 등)을 다운로드하고 설치합니다.
 
 ## 2단계. 다운로드 및 압축해제
 `Haxbotron`을 다운로드하기 위해 먼저 [메인 화면](https://github.com/dapucita/haxbotron)에 가서 우측 메뉴의 `Releases` 항목을 여세요.
 
-![](https://user-images.githubusercontent.com/45658904/100192791-e95eac00-2f35-11eb-88d1-cf1cba6c2305.PNG)
+![0-2](https://user-images.githubusercontent.com/45658904/106989433-8307cc80-67b5-11eb-954c-8e0e7f1b9ab5.PNG)
 
 원하는 버전의 압축파일을 다운로드해서 적당한 위치에 압축해제 합니다.
 
 압축해제한 폴더의 경로는 임의로 바꿔도 괜찮지만 나중에 봇 실행에 불편함이 없도록 간결한 이름을 사용할 것을 추천합니다.
 
-_이 문서에서 설명할때는 `C:\haxbotron-master` 에 압축해제한 것으로 칩니다._
+![0-3](https://user-images.githubusercontent.com/45658904/106989441-869b5380-67b5-11eb-9742-b8d668816410.PNG)
+
+_이 문서에서 설명할때는 `C:\haxbotron` 에 압축해제한 것으로 가정합니다._
 
 ## 3단계. 명령 프롬프트 실행 및 경로 이동
-![](https://user-images.githubusercontent.com/45658904/63106321-87d33200-bfbd-11e9-8cad-fd1e7465c317.PNG)
+![0-4](https://user-images.githubusercontent.com/45658904/106989841-6029e800-67b6-11eb-9f8f-b619f4e5e5ba.PNG)
 
 명령 프롬프트(cmd)를 켠 후 명령어를 입력해 압축해제한 폴더로 경로이동합니다.
 
 _`윈도우 키+R키`를 누르면 나오는 실행 창에 cmd를 입력하면 명령 프롬프트를 빠르게 켤 수 있습니다._
 
-> cd c:\haxbotron-master
+> cd c:\haxbotron
 
 _만약 C드라이브 대신 D, E와 같은 다른 드라이브에 압축해제하였다면 cd 명령어를 사용하기 전에, D: 혹은 E: 와 같은 방식으로 먼저 경로이동을 하여야 합니다._
 
-경로를 이동하면 게임 서버에 해당하는 `core`와 DB 서버에 해당하는 `db` 폴더를 확인할 수 있습니다.
+_경로를 이동하면 게임 서버에 해당하는 `core`와 DB 서버에 해당하는 `db` 폴더를 확인할 수 있습니다._
 
 ## 4단계. 패키지 설치 및 빌드
-`core`와 `db` 서버를 실행하기 위해 각각 패키지를 설치하고 빌드하여야 합니다.
+`core`와 `db` 서버를 실행하기 위해서는 먼저 패키지 설치와 빌드를 해야 합니다.
 
-먼저 `core` 폴더로 경로 이동하여 패키지를 설치하고 빌드하도록 합니다.
+두 서버를 한 번에 설치하고 빌드하는 편리한 명령어가 있습니다.
 
-> cd core
+먼저 다음 명령어를 입력하여 필요한 패키지를 설치합니다. 
 
-> npm install
+> npm run quick:install
 
-> npm run build
+또한 다음 명령어를 입력하여 빌드하도록 합니다.
 
-다 하였다면, 마찬가지의 과정을 `db` 폴더로 경로 이동하여 반복하도록 합니다.
+> npm run quick:build
 
-> cd ..
-
-> cd db
-
-> npm install
-
-> npm run build
+_빌드에 너무 많은 시간이 소요되어 진척이 없다면, [이 문서](https://github.com/dapucita/haxbotron/wiki/%EA%B3%A0%EA%B8%89-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)를 참고하세요._
 
 ## 5단계. 서버 실행하기
-위의 과정들을 잘 따라왔다면 현재 경로는 `db` 폴더일 것입니다. 이제 `db`와 `core` 서버를 각각 실행할 차례입니다.
+설치 및 빌드를 완료했다면 이제 서버를 실행할 수 있습니다.
+
+Haxbotron을 사용하기 위해서는 `core` 서버와 `db` 서버를 모두 실행해야 합니다.
 
 먼저 `db` 서버를 실행하도록 합니다.
 
-> npm start
+> npm run quick:start:db
 
-위의 명령어를 입력하면 서버가 실행됩니다.
+다음으로 명령 프롬프트 창을 새로 열고 `core` 서버를 실행하도록 합니다. 
 
-아직 끝난 것은 아닙니다. 이번에는 실제 게임 서버의 역할을 하는 `core` 서버를 실행하도록 합니다.
-
-> cd ..
-
-> cd core
-
-> npm start
+> npm run quick:start:core
 
 거의 다 되었습니다! `db` 서버와 `core` 서버를 모두 실행하였습니다.
 
-잘 되었다면 GUI 런처가 실행된 것을 확인할 수 있습니다.
+설치, 빌드, 실행을 마쳤다면 곧바로 `웹 기반 관리 시스템`을 사용할 수 있습니다.
 
-_GUI 런처 대신 콘솔 창에서 실행하려면 [CLI 런처를 사용](https://github.com/dapucita/haxbotron/wiki/How-to-launch-via-CLI) 해야 합니다._
+_Haxbotron을 사용 중에는 `db` 서버와 `core` 서버를 계속 켜두어야 합니다._
 
-## 6단계. 서버 설정하기
+## 6단계. 서버 관리하기
 서버를 실행하였다고 방이 바로 열리는 것은 아닙니다.
 
-방을 열기 위해서는 `Headless Token`을 발급받아 방을 인증하여야 합니다.
+우선 `웹 기반 관리 시스템`에 접속하도록 합니다.
 
-[여기에서](https://www.haxball.com/headlesstoken) 토큰 키를 발급받으세요.
+`크롬` 등의 웹 브라우저를 열고 `127.0.0.1:12001`에 접속하세요.
 
-![](https://user-images.githubusercontent.com/45658904/63107595-324c5480-bfc0-11e9-963a-37ec839ac142.PNG)
+_`인터넷 익스플로러`(IE)와 같은 구식 브라우저는 제대로 지원되지 않을 수 있습니다. 최신 웹 브라우저를 사용하세요._
 
-> Token obtained: "abcdefghijklmnopqrstuvwxyz"
+![1](https://user-images.githubusercontent.com/45658904/106989446-8733ea00-67b5-11eb-8019-58ae42713545.PNG)
 
-쌍따옴표를 제외한 토큰 키 전체를 복사하여 런처의 입력 창에 붙여넣도록 합니다.
+이번이 첫 실행이므로 `관리자 계정`을 생성해야 합니다. `Installation`을 클릭하세요.
 
-다음으로 방 제목 등 열고싶은 방의 정보를 입력합니다.
+![2](https://user-images.githubusercontent.com/45658904/106989448-87cc8080-67b5-11eb-8e97-8132eda1c203.PNG)
 
-![](https://user-images.githubusercontent.com/45658904/63107405-dd104300-bfbf-11e9-9468-65d7a94af810.PNG)
+`관리자 계정`으로 사용될 아이디와 비밀번호를 입력하고 생성하세요.
 
-비밀번호(Password)를 지워야 다른 사람들이 비밀번호 없이 들어올 수 있습니다.
+_`관리자 계정`은 게임 내에서의 `슈퍼 어드민`과는 다르며, 서버 자체를 관리하기 위해 사용되므로 다른 사람과 공유하지 마세요._
 
-Public을 체크한 상태로 두어야 방 목록에 나타납니다.
+![3](https://user-images.githubusercontent.com/45658904/106989450-88651700-67b5-11eb-8c22-c7066f284a6e.PNG)
 
-다 된 후에 런처의 RUN 버튼을 클릭하면 봇 방이 실행됩니다.
+`관리자 계정`이 만들어진 후에는 자동으로 관리 페이지로 이동됩니다. 앞으로도 이 계정을 사용하여 관리 시스템에 로그인할 수 있습니다.
 
-정상적으로 됐다면 잠시 후에 봇 방의 링크가 생성됩니다. 잘 되지 않는다면 다시 시도해보세요.
+'Room List' 메뉴를 클릭하면 전체 방 목록을 볼 수 있습니다. 클릭하세요.
 
-봇 방을 운영중에 명령 프롬프트 창을 닫아서는 안됩니다.
+![4](https://user-images.githubusercontent.com/45658904/106989451-88651700-67b5-11eb-9542-fdac067207fe.PNG)
 
+사이드 메뉴의 'Create New Room'을 클릭하여 방을 새로 열 수 있습니다. 클릭하세요.
 
+![5](https://user-images.githubusercontent.com/45658904/106989453-88fdad80-67b5-11eb-8267-b78476199679.PNG)
+
+방을 새로 열 때는 고유의 `RUID`와 `인증 토큰`이 필요합니다.
+
+`RUID`(Room Unique Identifier)는 각 방을 구분해주는 식별자입니다.
+
+_`RUID`가 달라야 서로 다른 방으로 취급되므로, 이미 사용중인 `RUID`를 재사용해서는 안됩니다._
+
+_나중에 방을 닫았다가 다시 여는 경우, 기존의 데이터를 불러오고 싶으면 이전에 사용했던 `RUID`를 다시 사용하면 됩니다._
+
+`인증 토큰`은 방을 열기 위해 꼭 필요하며, `Haxball Headless Host`가 발급해줍니다. 입력 창 옆의 버튼을 클릭하여 발급받으세요.
+
+> Token obtained: "`이 부분이 인증 토큰입니다`"
+
+_이미 사용중인 `인증 토큰`을 재사용해서는 안됩니다. `인증 토큰`은 일정 시간이 경과하면 만료되므로 다시 발급받으세요._
+
+다른 설정 값들은 필요에 따라 알맞게 바꾸면 됩니다. 위키에 있는 문서들을 읽어보세요.
+
+양식을 제대로 채웠다면 방이 잘 열릴 것입니다. 확인해보세요!
+
+`웹 기반 관리 시스템`은 자유롭게 켜고 꺼도 됩니다. 단, `core` 서버와 `db` 서버를 끄면 봇이 멈추므로 사용 중에는 종료하지 마세요.
+
+## 다음 단계로
+
+위 과정을 그대로 따라했다면 서버가 기본 값으로 설정됩니다.
+
+보안을 강화하고 세부적으로 설정하려면 다음 문서들을 읽어보세요.
+
+- [사전에 미리 설정하기](https://github.com/dapucita/haxbotron/wiki/%5BKorean%5D-%EC%82%AC%EC%A0%84%EC%97%90-%EB%AF%B8%EB%A6%AC-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+- [고급 설정하기](https://github.com/dapucita/haxbotron/wiki/%EA%B3%A0%EA%B8%89-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+- 방 세부 설정
+- 맵 추가
+- 번역 변경
