@@ -5,6 +5,9 @@ This wiki shows you detailed informations about `Haxbotron` Project.
 
 Check also `README.md` and documents in `docs`.
 
+## Quick Start
+You can start `Haxbotron` with [this document](https://github.com/dapucita/haxbotron/wiki/Getting-Started).
+
 ## Operating Structure
 ![haxbotron-img](https://user-images.githubusercontent.com/45658904/107004380-89a43d00-67d1-11eb-919b-90250adbc4a6.png)
 
