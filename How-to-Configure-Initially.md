@@ -9,7 +9,7 @@ You don't have to build(compile) again after configure, so it is very convenient
 *Tweaks settings in previous versions are also integrated into this way.*
 
 ### How to set
-First create `.env` file into the directory where `game server(core) is located.
+First create `.env` file into the directory where `game server`(core) is located.
 
 After create the file, open and edit by text editor and save it.
 
