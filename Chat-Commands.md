@@ -1,4 +1,4 @@
-Language : English, Korean(한국어)
+Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wiki/%EC%9D%B8%EA%B2%8C%EC%9E%84-%EC%B1%84%ED%8C%85-%EB%AA%85%EB%A0%B9%EC%96%B4)
 
 # Chat Commands available in Game
 Any players can command via chat on the game. Available commands are depends on player's hierarchy level.
