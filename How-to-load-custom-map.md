@@ -29,3 +29,6 @@ You have to build again for apply changes.
 Open `Create new room` page in the `Web-based Management System` and find `Game Rules` section.
 
 After that, edit `Default Map Name` and `Ready Map Name` textfield.
+
+## See also
+[Available built-in maps name tags](https://github.com/dapucita/haxbotron/wiki/Available-built-in-maps-name-tags)
