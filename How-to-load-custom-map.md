@@ -1,4 +1,4 @@
-_This document is outdated. Please visit our Discord._
+Language : English, Korean(한국어)
 
 # How to load custom maps
 First, you have to create `*.hbs.ts` file in `core/lib/stadium` directory.
