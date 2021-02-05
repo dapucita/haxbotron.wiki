@@ -1,3 +1,7 @@
+_THIS DOCUMENT IS OUTDATED._
+
+_YOU DON'T NEED TO USE CLI. YOU CAN MANAGE YOUR SERVER ON WEB-BASED SYSTEM._
+
 # How to launch via CLI
 
 You can use special script to operate programs on the command line.
