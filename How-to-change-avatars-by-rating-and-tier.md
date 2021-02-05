@@ -1,19 +1,20 @@
 # How to change avatars by rating and tier
 You can override players' avatar by rating and tier system.
 
-Open `resources/settings.json` file and edit:
+Open Create new room page in the Web-base Management System and find `Bot Settings` section.
 
 ```json
-...
-"avatarOverridingByTier" : true
+{
+    "avatarOverridingByTier" : true
+}
 ```
 
 Set `avatarOverridingByTier` option as true.
 
-After that, open `resources/HElo/tiers.json` file and edit:
+After that, find `HElo Configuration` section and edit:
 
 ```json
-{   
+"tier": {   
     "class_tier_1" : 500,
     "class_tier_2" : 700,
     "class_tier_3" : 800,
@@ -28,10 +29,10 @@ After that, open `resources/HElo/tiers.json` file and edit:
 
 Set the rating score criteria for each tiers.
 
-And then, open `resources/HElo/avatars.json` file and edit:
+And then edit:
 
 ```json
-{   
+"avatar": {   
     "avatar_unknown" : "❔",
     
     "avatar_tier_new" : "🌱",
@@ -49,10 +50,10 @@ And then, open `resources/HElo/avatars.json` file and edit:
 
 Set the avatars for each tiers.
 
-If you want to change given chances of placement games, open `resources/HElo/rating.json` file and edit:
+If you want to change given chances of placement games, edit:
 
 ```json
-{
+"factor": {
     "placement_match_chances" : 10,
 
     "factor_k_placement" : 50,
