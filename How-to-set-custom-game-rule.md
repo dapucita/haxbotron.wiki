@@ -1,74 +1,33 @@
 # How to set custom game rule
-Built-in game rules are provided, but you can use your own game rule.
+You can use your own custom game rule for operating game rooms.
 
-You can check some built-in rules in `core\model\GameRules\preset` directory.
+Open `Create new room` page in the `Web-base Management System` and find `Game Rules` section.
 
-In this document, suppose that you will load built-in maps named as `gbhothuge` and `gbtraining`.
+In this document, suppose that you will use built-in maps named as `gbhothuge` and `gbtraining`.
 
 _See also [How to load custom map](https://github.com/dapucita/haxbotron/wiki/How-to-load-custom-map)._
 
-## Step 1. Set the game rule
-Create your custom file(`*.rule.ts`) and edit:
+## Set the game rule
+Edit each of textfields boxes.
 
-```js
-import { GameRule } from "../GameRule";
-import * as gbhothuge from "../../../resources/stadium/gbhothuge.hbs";
-import * as gbtraining from "../../../resources/stadium/gbtraining.hbs";
+`Rule Name` and `Rule Description`: describe about your game rule
 
-export var gameRule: GameRule = {
-    ruleName: "[rule name]",
-    ruleVersion: "[rule version]",
-    ruleAuthor: "[rule author]",
-    ruleDescripttion: "[rule description]",
-    requisite: {
-        minimumPlayers: [player minimum requisite],
-        eachTeamPlayers: [team quota] ,
-        timeLimit: [time limitation of the game match],
-        scoreLimit: [score limitation of the game match],
-        teamLock: [allow players move team]
-    },
-    autoAdmin: [automatic grant admin permission],
-    autoOperating: [automatic game operating],
-    captain: [captain mode],
-    statsRecord: [stats recording],
-    defaultMap: gbhothuge.stadiumText,
-    readyMap: gbtraining.stadiumText
-}
-```
+`Minimum Players Need`: player minimum requisite for the game room
 
-You have to set some options in the `gameRule` block.
+`Number of Team Players`: team quota
 
-Edit `ruleName`, `ruleVersion`, `ruleAuthor`, `ruleDescripttion` properties for explain your game rule.
+`timeLimit`: time limitation of the game match
 
-The game room will be operated as training(ready) mode until `minimumPlayers` is met.
+`scoreLimit`: score limitation of the game match
 
-After sufficient players are joined, each team will be have players as `eachTeamPlayers`.
+`teamLock`: switch on/off team moving by player
 
-The game match will be end when `timeLimit` and `scoreLimit` are reached.
+`autoAdmin`: switch on/off auto admin appointment
 
-If you set `teamLock` as `true`, the players couldn't move their team without admin.
+`autoOperating`: switch on/off auto operating
 
-The bot will appoint admin player automatically when `autoAdmin` is enabled.
+`statsRecord`: switch on/off stats recording
 
-And the game room and match will be operated automatically when `autoOperating` is enabled.
+`Default Map Name`: name of default map (for game mode)
 
-Enable `statsRecord` if you want to use ranking system and record players' stats.
-
-Set your map file as `defaultMap` and `readyMap`. See also [How to load custom map](https://github.com/dapucita/haxbotron/wiki/How-to-load-custom-map).
-
-_`captain` is not supported yet._
-
-## Step 2. Load the game rule
-Open `bot.ts` and edit:
-
-```js
-...
-import { gameRule } from "./model/GameRules/preset/captain.rule";
-...
-```
-
-`captain.rule` is name of the game rule file.
-
-After that, build again for apply the changes.
-
-> npm run build
+`Ready Map Name`: name of training map (for ready mode)
