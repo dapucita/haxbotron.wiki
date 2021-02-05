@@ -1,3 +1,7 @@
+Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wiki/%EA%B3%A0%EA%B8%89-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+
+***
+
 # Advanced Steps
 If you want to manage your server in advanced steps, refer to this document.
 
