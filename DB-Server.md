@@ -1,8 +1,7 @@
 # DB Server
 ## for Operators
-[How to set DB Server](https://github.com/dapucita/haxbotron/wiki/How-to-set-DB-Server)
-
-[How to Backup DB](https://github.com/dapucita/haxbotron/wiki/How-to-Backup-DB)
+- [How to set DB Server](https://github.com/dapucita/haxbotron/wiki/How-to-set-DB-Server)
+- [How to Backup DB](https://github.com/dapucita/haxbotron/wiki/How-to-Backup-DB)
 
 
 
