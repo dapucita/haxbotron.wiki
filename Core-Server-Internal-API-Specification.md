@@ -18,7 +18,7 @@
 * [Control Room APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-control-room-apis)
 * [Server Information APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#%EF%B8%8F-server-information-apis)
 * [Super Admin APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-super-admin-apis)
-* Ban List APIs
+* [Ban List APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-ban-list-apis)
 * [RUID List APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-ruid-list-apis)
 
 ***
@@ -307,7 +307,7 @@ These APIs are for CRUD Superadmin key. Login is required.
 
 #### Request Query
 |Nmae|Description|
-|--|--|--|
+|--|--|
 |start|starting index for pagination|
 |count|items count for pagination|
 
@@ -364,7 +364,7 @@ These APIs are for CRUD Ban List. Login is required.
 
 #### Request Query
 |Nmae|Description|
-|--|--|--|
+|--|--|
 |start|starting index for pagination|
 |count|items count for pagination|
 
