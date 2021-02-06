@@ -306,7 +306,7 @@ These APIs are for CRUD Superadmin key. Login is required.
 |GET|/:ruid|Get all superadmin data from game room `:ruid`|
 
 #### Request Query
-|Nmae|Description|
+|Name|Description|
 |--|--|
 |start|starting index for pagination|
 |count|items count for pagination|
@@ -363,7 +363,7 @@ These APIs are for CRUD Ban List. Login is required.
 |ruid|Target room's `ruid`|
 
 #### Request Query
-|Nmae|Description|
+|Name|Description|
 |--|--|
 |start|starting index for pagination|
 |count|items count for pagination|
