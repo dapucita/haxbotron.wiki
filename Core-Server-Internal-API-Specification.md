@@ -10,6 +10,7 @@
 |v1|/api/v1/room|Control Room APIs|
 |v1|/api/v1/system|Server Information APIs|
 |v1|/api/v1/superadmin|Super Admin APIs|
+|v1|/api/v1/banlist|Ban List APIs|
 |v1|/api/v1/ruidlist|RUID List APIs|
 
 * [Init Configuration APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-init-configuration-apis)
@@ -17,6 +18,7 @@
 * [Control Room APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-control-room-apis)
 * [Server Information APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#%EF%B8%8F-server-information-apis)
 * [Super Admin APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-super-admin-apis)
+* Ban List APIs
 * [RUID List APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-ruid-list-apis)
 
 ***
@@ -338,6 +340,94 @@ These APIs are for CRUD Superadmin key. Login is required.
 |Method|Request URL|Description|
 |--|--|--|
 |DELETE|/:ruid/:key|Delete superadmin key `:key` from game room `:ruid|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||deleted|
+|400||failed|
+
+***
+## 🚫 Ban List APIs
+These APIs are for CRUD Ban List. Login is required.
+
+### 🚫 Get all BanList
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid|Get all ban list from game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Query
+|Nmae|Description|
+|--|--|--|
+|start|starting index for pagination|
+|count|items count for pagination|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|{ `conn`: String, `reason`: String, `register`: Number, `expire`: Number }[]||
+|404||no data|
+
+### 🚫 Get ban information
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/:conn|Get ban information in the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+|conn|Target player's `conn`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|{ `conn`: String, `reason`: String, `register`: Number, `expire`: Number }|Player information|
+|401||rejected|
+|404||No exists|
+
+### 🚫 Add Ban List
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid|Ban from game room `:ruid|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|`conn`: string||Yes|
+|`reason`: string||Yes|
+|`seconds`: number||Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||registered|
+|400||failed|
+
+### 🚫 Delete from Ban List
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/:ruid/:conn|Unban `:conn` from game room `:ruid|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+|conn|Target player's `conn`|
 
 #### Response
 |Status|Body|Description|
