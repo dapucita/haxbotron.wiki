@@ -75,7 +75,7 @@
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
-|POST|/player/|register new player.|
+|POST|/player|register new player.|
 
 #### Request Body
 |Type|Description|Required|
@@ -92,7 +92,13 @@
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
-|GET|/player/|get all players list.|
+|GET|/player|get all players list.|
+
+#### Request Query
+|Name|Description|
+|--|--|--|
+|start|starting index for pagination|
+|count|items count for pagination|
 
 #### Request Body
 |Type|Description|Required|
@@ -160,7 +166,7 @@
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
-|POST|/banlist/|register new player into ban list.|
+|POST|/banlist|register new player into ban list.|
 
 #### Request Body
 |Type|Description|Required|
@@ -177,7 +183,13 @@
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
-|GET|/banlist/|get all banned players list.|
+|GET|/banlist|get all banned players list.|
+
+#### Request Query
+|Name|Description|
+|--|--|--|
+|start|starting index for pagination|
+|count|items count for pagination|
 
 #### Request Body
 |Type|Description|Required|
@@ -245,7 +257,7 @@
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
-|POST|/superadmin/|register new super admin key.|
+|POST|/superadmin|register new super admin key.|
 
 #### Request Body
 |Type|Description|Required|
@@ -262,6 +274,12 @@
 |Method|Request URL|Description|
 |--|--|--|
 |GET|/superadmin|read all super admin keys|
+
+#### Request Query
+|Name|Description|
+|--|--|--|
+|start|starting index for pagination|
+|count|items count for pagination|
 
 #### Response
 |Status|Body|Description|
