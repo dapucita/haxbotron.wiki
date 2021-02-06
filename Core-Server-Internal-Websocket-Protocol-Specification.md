@@ -46,6 +46,7 @@
 ### `origin` property
 |Origin Name|Description|
 |--|--|
+|system|log by system|
 |initialisation|initialisation of bot|
 |updateAdmins|change of a player's admin permission|
 |super|super admin player's action|
