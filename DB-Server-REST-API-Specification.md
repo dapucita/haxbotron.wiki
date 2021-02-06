@@ -96,7 +96,7 @@
 
 #### Request Query
 |Name|Description|
-|--|--|--|
+|--|--|
 |start|starting index for pagination|
 |count|items count for pagination|
 
@@ -187,7 +187,7 @@
 
 #### Request Query
 |Name|Description|
-|--|--|--|
+|--|--|
 |start|starting index for pagination|
 |count|items count for pagination|
 
@@ -277,7 +277,7 @@
 
 #### Request Query
 |Name|Description|
-|--|--|--|
+|--|--|
 |start|starting index for pagination|
 |count|items count for pagination|
 
