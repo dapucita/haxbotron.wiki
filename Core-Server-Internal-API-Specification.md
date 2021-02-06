@@ -251,6 +251,32 @@ See more information about `DetailRoomInfo` object in [here](https://github.com/
 
 See more information about `Player` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-Player-Object).
 
+### 📦 Fixed-term Ban the Player
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/:ruid/player/:id|Fixed-term Ban the player in the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+|id|Target player's `id`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|`ban`: Boolean|Ban or Kick (Kick is recommended)|Yes|
+|`seconds`: Number|Duration|Yes|
+|`message`: String|Ban Reason|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`Player` object|Player information|
+|401||rejected|
+|404||No exists|
+
 ### 📦 Broadcast (Send Message)
 #### Request
 |Method|Request URL|Description|
