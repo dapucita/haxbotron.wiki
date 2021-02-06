@@ -303,6 +303,12 @@ These APIs are for CRUD Superadmin key. Login is required.
 |--|--|--|
 |GET|/:ruid|Get all superadmin data from game room `:ruid`|
 
+#### Request Query
+|Nmae|Description|
+|--|--|--|
+|start|starting index for pagination|
+|count|items count for pagination|
+
 #### Response
 |Status|Body|Description|
 |--|--|--|
