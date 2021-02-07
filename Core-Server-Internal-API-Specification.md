@@ -9,6 +9,7 @@
 |v1|/api/v1/auth|JWT Auth APIs|
 |v1|/api/v1/room|Control Room APIs|
 |v1|/api/v1/system|Server Information APIs|
+|v1|/api/v1/playerlist|Player List APIs|
 |v1|/api/v1/superadmin|Super Admin APIs|
 |v1|/api/v1/banlist|Ban List APIs|
 |v1|/api/v1/ruidlist|RUID List APIs|
@@ -17,6 +18,7 @@
 * [JWT Auth APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-jwt-auth-apis)
 * [Control Room APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-control-room-apis)
 * [Server Information APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#%EF%B8%8F-server-information-apis)
+* Player List APIs
 * [Super Admin APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-super-admin-apis)
 * [Ban List APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-ban-list-apis)
 * [RUID List APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-ruid-list-apis)
@@ -319,6 +321,56 @@ These APIs are used for investigate server and system information. Login is requ
 |401||rejected|
 
 See more information about `ServerInfo` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-ServerInfo-Object).
+
+***
+
+## ⛹️ Player List APIs
+These APIs are for CRUD Player Account List. Login is required.
+
+### ⛹️ Get all player accounts
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid|Get all player accounts in the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Query
+|Name|Description|
+|--|--|
+|start|starting index for pagination|
+|count|items count for pagination|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`PlayerStorage[]` object|Player accounts with information|
+|401||rejected|
+|404||No game rooms exist|
+
+### ⛹️ Get player's info
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/:auth|Find the player in the game room `:ruid` with `:auth` and get the account information|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+|auth|Target player account's `auth`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`PlayerStorage` object|Player information|
+|401||rejected|
+|404||No exists|
+
+See more information about `PlayerStorage` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-PlayerStorage-Object).
 
 ***
 
