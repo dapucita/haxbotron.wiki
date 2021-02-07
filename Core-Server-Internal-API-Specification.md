@@ -18,7 +18,7 @@
 * [JWT Auth APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-jwt-auth-apis)
 * [Control Room APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-control-room-apis)
 * [Server Information APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#%EF%B8%8F-server-information-apis)
-* Player List APIs
+* [Player List APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#%EF%B8%8F-player-list-apis)
 * [Super Admin APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-super-admin-apis)
 * [Ban List APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-ban-list-apis)
 * [RUID List APIs](https://github.com/dapucita/haxbotron/wiki/Core-Server-Internal-API-Specification#-ruid-list-apis)
@@ -350,6 +350,8 @@ These APIs are for CRUD Player Account List. Login is required.
 |200|`PlayerStorage[]` object|Player accounts with information|
 |401||rejected|
 |404||No game rooms exist|
+
+See more information about `PlayerStorage` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-PlayerStorage-Object).
 
 ### ⛹️ Get player's info
 #### Request
