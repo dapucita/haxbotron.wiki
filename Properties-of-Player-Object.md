@@ -1,5 +1,5 @@
 # Properties of `Player` Object
-`Player` class implements `PlayerObject`. See also [source code](https://github.com/dapucita/haxbotron/blob/master/core/model/GameObject/Player.ts).
+`Player` class implements `PlayerObject`. See also [source code](https://github.com/dapucita/haxbotron/blob/master/core/game/model/GameObject/Player.ts).
 ```js
 {
     id: number
