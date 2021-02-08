@@ -275,7 +275,7 @@ See more information about `Player` object in [here](https://github.com/dapucita
 #### Response
 |Status|Body|Description|
 |--|--|--|
-|200|`Player` object|Player information|
+|204||Success|
 |401||rejected|
 |404||No exists|
 
