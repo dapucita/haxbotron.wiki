@@ -345,6 +345,24 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |401||Rejected|
 |404||No exists game room|
 
+### 📦 Delete Notice
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/:ruid/social/notice|Delete notice message from the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||Delete completed|
+|401||Rejected|
+|404||No exists game room|
+
 ***
 
 ## 🖥️ Server Information APIs
