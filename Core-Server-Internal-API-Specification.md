@@ -303,6 +303,48 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |401||Rejected|
 |404||No exists game room|
 
+### 📦 Get Notice
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/social/notice|Get notice message from the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`message`: string|Text message|
+|401||rejected|
+|404||No exists|
+
+### 📦 Set Notice
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/social/notice|Set notice message to the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|message|Text message|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|201||Set completed|
+|400||Request body is unfulfilled|
+|401||Rejected|
+|404||No exists game room|
+
 ***
 
 ## 🖥️ Server Information APIs
