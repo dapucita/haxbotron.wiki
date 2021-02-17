@@ -36,6 +36,8 @@ If you(the player) type a command by chat...
 
 `!afk MSG` switches to idle status, or return to active status if already in afk mode. MSG is the reason, and it can be skipped.
 
+`!notice` shows you notice message.
+
 ## Game Commands for Admin Players
 `!freeze` prohibits all players without admin to chat. Or unmute if the players are already muted.
 
