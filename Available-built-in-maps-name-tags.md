@@ -1,3 +1,5 @@
+_This manual is written in English and based on v0.4.4._
+
 # Available built-in maps name tags
 
 `big`, `bigeasy`, `bighockey`, `bigrounded`, `clssic`, `easy`, 
