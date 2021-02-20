@@ -1,5 +1,7 @@
 Language : English, Korean(한국어)
 
+_This manual is written in English and based on v0.4.4._
+
 # How to load custom maps
 First, you have to create `*.hbs.ts` file in `core/lib/stadium` directory.
 
