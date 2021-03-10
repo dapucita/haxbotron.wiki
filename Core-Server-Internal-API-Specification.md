@@ -363,6 +363,48 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |401||Rejected|
 |404||No exists game room|
 
+### 📦 Set Password
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/info/password|Set password for the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|password|Plain Password|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|201||Set completed|
+|400||Request body is unfulfilled|
+|401||Rejected|
+|404||No exists game room|
+
+### 📦 Delete Password
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/:ruid/info/password|Clear password from the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|201||Clear completed|
+|401||Rejected|
+|404||No exists game room|
+
 ***
 
 ## 🖥️ Server Information APIs
