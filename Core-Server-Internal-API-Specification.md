@@ -401,7 +401,7 @@ See more information about `Player` object in [here](https://github.com/dapucita
 #### Response
 |Status|Body|Description|
 |--|--|--|
-|201||Clear completed|
+|204||Clear completed|
 |401||Rejected|
 |404||No exists game room|
 
