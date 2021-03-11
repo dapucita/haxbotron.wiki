@@ -303,6 +303,32 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |401||Rejected|
 |404||No exists game room|
 
+### 📦 Whisper (Send Message)
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/chat|Send chat message to the specific player|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+|id|Target player's `id`|
+
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|message|Text message|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|201||Message is sent|
+|400||Request body is unfulfilled|
+|401||Rejected|
+|404||No exists game room or player|
+
 ### 📦 Get Notice
 #### Request
 |Method|Request URL|Description|
