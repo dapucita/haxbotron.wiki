@@ -307,7 +307,7 @@ See more information about `Player` object in [here](https://github.com/dapucita
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
-|POST|/:ruid/chat|Send chat message to the specific player|
+|POST|/:ruid/chat/:id|Send chat message to the specific player|
 
 #### Request Parameter
 |Name|Description|
