@@ -130,3 +130,8 @@ _이 옵션에 대해서는 [How to change avatars by rating and tier](https://g
 `chatLengthLimit` : 채팅의 글자수 제한을 결정합니다.
 
 _헥스볼 게임에서 기본적으로 닉네임은 최대 25자, 채팅은 최대 140자까지 허용됩니다._
+
+## 중복 닉네임 금지
+`forbidDuplicatedNickname` : 중복 닉네임을 금지할지 결정합니다.
+
+_이 옵션을 활성화하면, 닉네임 뒤에 공백 문자를 사용하는 것이 금지됩니다._
