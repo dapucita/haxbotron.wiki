@@ -1,6 +1,8 @@
 Language : [English](https://github.com/dapucita/haxbotron/wiki/AntiTrolling-Options), Korean(한국어)
 
 _This manual is written in Korean._
+
+_이 문서는 0.5.0 버전을 기준으로 작성되었습니다._
 ***
 # 트롤링 방지 옵션
 `웹 기반 관리 시스템` 상의 `Bot Settings` 섹션을 수정하여 옵션을 켜고 끌 수 있으며, 세부사항도 조정할 수 있습니다.
