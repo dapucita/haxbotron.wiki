@@ -129,5 +129,3 @@ _Default game limitation of nickname is 25 letters and of chat is 140 letters._
 ## Forbid Duplicated Nickname
 
 `forbidDuplicatedNickname` : Switch on/off for forbid duplicated nickname.
-
-_If this option is enabled, whitespace characters following nickname are prohibited._
