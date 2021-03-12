@@ -1,4 +1,6 @@
 Language : English, [Korean(한국어)](https://github.com/dapucita/haxbotron/wiki/%5BKorean%5D-%ED%8A%B8%EB%A1%A4%EB%A7%81-%EB%B0%A9%EC%A7%80-%EC%98%B5%EC%85%98)
+
+_This manual is written in English and based on v0.5.0_
 ***
 # AntiTrolling Options
 You can decide whether to use these features by modifying the `Bot Settings` section in the `Web-based Management System`.
