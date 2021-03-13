@@ -136,4 +136,4 @@ _Default game limitation of nickname is 25 letters and of chat is 140 letters._
 
 `chatTextFilter`: Switch on/off for forbid banned words in chat message.
 
-_If these options are enabled, the seperator word **|,|** also will be banned._
+_If these options are enabled, the seperator word `|,|` also will be banned._
