@@ -31,6 +31,18 @@
 |ruid|string|identify which room the notification came from|
 |playerID|number|player's numeric id|
 
+## 📜 Player Status Changed Event from Server
+|Event Name|Description|Content|
+|--|--|--|
+|statuschange|Status changed notification|JSON|
+
+|Property|Type|Description|
+|--|--|--|
+|ruid|string|identify which room the notification came from|
+|playerID|number|player's numeric id|
+
+This event is caused when player's `team`, `admin`, `superadmin`, `mute`, `afk` is changed.
+
 ## 📃 Log Event from Server
 |Event Name|Description|Content|
 |--|--|--|
