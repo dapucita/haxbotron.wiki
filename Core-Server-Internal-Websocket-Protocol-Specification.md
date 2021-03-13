@@ -41,7 +41,7 @@
 |ruid|string|identify which room the notification came from|
 |playerID|number|player's numeric id|
 
-This event is caused when player's `team`, `admin`, `superadmin`, `mute`, `afk` is changed.
+This event is caused when player's `team`, `admin`, `superadmin`, `mute`, `freeze`, `afk` is changed.
 
 ## 📃 Log Event from Server
 |Event Name|Description|Content|
