@@ -495,7 +495,7 @@ See more information about `Player` object in [here](https://github.com/dapucita
 #### Request
 |Method|Request URL|Description|
 |--|--|--|
-|POST|/:ruid/filter/chat|Set Chatfilter for the game room|
+|POST|/:ruid/filter/chat|Set Chat filter for the game room|
 
 #### Request Parameter
 |Name|Description|
@@ -512,6 +512,42 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |--|--|--|
 |201||Set completed|
 |400||Request body is unfulfilled|
+|401||Rejected|
+|404||No exists game room|
+
+### 📦 Delete Nickname Filter
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/:ruid/filter/nickname|Delete Nickname filter from the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||Delete completed|
+|401||Rejected|
+|404||No exists game room|
+
+### 📦 Delete Chat Filter
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/:ruid/filter/chat|Delete Chat filter from the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||Delete completed|
 |401||Rejected|
 |404||No exists game room|
 
