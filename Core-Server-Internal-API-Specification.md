@@ -293,6 +293,7 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |Status|Body|Description|
 |--|--|--|
 |204||Success|
+|400||Request body is unfulfilled|
 |401||rejected|
 |404||No exists|
 
