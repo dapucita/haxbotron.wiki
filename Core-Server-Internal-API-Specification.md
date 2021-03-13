@@ -431,6 +431,90 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |401||Rejected|
 |404||No exists game room|
 
+### 📦 Get Nickname Filtering Pool
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/filter/nickname|Get nickname filtering pool for the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`pool`: string|Banned words seperated by `\|,\|`|
+|401||rejected|
+|404||No exists game room|
+
+### 📦 Get Chat Filtering Pool
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/filter/chat|Get chat filtering pool for the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`pool`: string|Banned words seperated by `\|,\|`|
+|401||rejected|
+|404||No exists game room|
+
+### 📦 Set Nickname Filter
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/filter/nickname|Set Nickname filter for the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|pool|Plain Text includes banned words sperated by `\|,\|`|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|201||Set completed|
+|400||Request body is unfulfilled|
+|401||Rejected|
+|404||No exists game room|
+
+### 📦 Set Chat Filter
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/filter/chat|Set Chatfilter for the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|pool|Plain Text includes banned words sperated by `\|,\|`|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|201||Set completed|
+|400||Request body is unfulfilled|
+|401||Rejected|
+|404||No exists game room|
+
 ***
 
 ## 🖥️ Server Information APIs
