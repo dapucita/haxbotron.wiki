@@ -342,30 +342,6 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |401||rejected|
 |404||No exists|
 
-### 📦 Broadcast (Send Message)
-#### Request
-|Method|Request URL|Description|
-|--|--|--|
-|POST|/:ruid/chat|Send chat message to the game room|
-
-#### Request Parameter
-|Name|Description|
-|--|--|
-|ruid|Target room's `ruid`|
-
-#### Request Body
-|Type|Description|Required|
-|--|--|--|
-|message|Text message|Yes|
-
-#### Response
-|Status|Body|Description|
-|--|--|--|
-|201||Broadcast completed|
-|400||Request body is unfulfilled|
-|401||Rejected|
-|404||No exists game room|
-
 ### 📦 Check Chat Freezed
 #### Request
 |Method|Request URL|Description|
@@ -418,6 +394,30 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |--|--|--|
 |204||Success|
 |401||rejected|
+|404||No exists game room|
+
+### 📦 Broadcast (Send Message)
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/chat|Send chat message to the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|message|Text message|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|201||Broadcast completed|
+|400||Request body is unfulfilled|
+|401||Rejected|
 |404||No exists game room|
 
 ### 📦 Whisper (Send Message)
