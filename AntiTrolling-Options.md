@@ -133,4 +133,5 @@ _Default game limitation of nickname is 25 letters and of chat is 140 letters._
 ## Text Filter
 
 `nicknameTextFilter`: Switch on/off for forbid banned words in player's nickname.
+
 `chatTextFilter`: Switch on/off for forbid banned words in chat message.
