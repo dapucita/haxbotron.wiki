@@ -253,6 +253,68 @@ See more information about `DetailRoomInfo` object in [here](https://github.com/
 
 See more information about `Player` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-Player-Object).
 
+### 📦 Check Player Muted
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/player/:id/permission/mute|Get mute status of the player in the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+|id|Target player's `id`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`mute`: Boolean, `muteExpire`: Number|Mute status|
+|401||rejected|
+|404||No exists|
+
+### 📦 Mute the Player
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/player/:id/permission/mute|Mute the player in the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+|id|Target player's `id`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|`muteExpire`: Number|Expiration time as Unix Timestamp|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||Success|
+|401||rejected|
+|404||No exists|
+
+### 📦 Unmute the Player
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/:ruid/player/:id/permission/mute|Unmute the player in the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+|id|Target player's `id`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||Success|
+|401||rejected|
+|404||No exists|
+
 ### 📦 Fixed-term Ban the Player
 #### Request
 |Method|Request URL|Description|
