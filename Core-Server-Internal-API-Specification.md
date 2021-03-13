@@ -366,6 +366,60 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |401||Rejected|
 |404||No exists game room|
 
+### 📦 Check Chat Freezed
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/info/freeze|Get freeze status of the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`freezed`: Boolean|Freeze status|
+|401||rejected|
+|404||No exists game room|
+
+### 📦 Freeze Chat
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/info/freeze|Freeze whole chat in the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||Success|
+|401||rejected|
+|404||No exists game room|
+
+### 📦 Unfreeze Chat
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|DELETE|/:ruid/info/freeze|Unfreeze whole chat in the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|204||Success|
+|401||rejected|
+|404||No exists game room|
+
 ### 📦 Whisper (Send Message)
 #### Request
 |Method|Request URL|Description|
