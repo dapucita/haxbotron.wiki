@@ -668,6 +668,55 @@ See more information about `Player` object in [here](https://github.com/dapucita
 |401||Rejected|
 |404||No exists game room|
 
+### 📦 Get Team Colours
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|GET|/:ruid/asset/team/colour|Get team colours from the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|200|`red`: TeamColours, `blue`: TeamColours|Team colours data|
+|401||rejected|
+|404||No exists game room|
+
+See more information about `TeamColours` object in [here](https://github.com/dapucita/haxbotron/wiki/Properties-of-TeamColours-Object).
+
+### 📦 Set Team Colours
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/asset/team/colour|Set team colours for the game room|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|team: number|1 for Red or 2 for Blue|Yes|
+|angle: number|angle for the team color stripes (in degrees)|Yes|
+|textColour: number|color of the player avatars|Yes|
+|teamColour1: number|first color for the team|Yes|
+|teamColour2: number|second color for the team|Yes|
+|teamColour3: number|third color for the team|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|201||Set completed|
+|400||Request body is unfulfilled|
+|401||Rejected|
+|404||No exists game room or wrong team ID|
+
 ***
 
 ## 🖥️ Server Information APIs
