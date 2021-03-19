@@ -460,11 +460,37 @@ See more information about `Player` object in [here](https://github.com/dapucita
 #### Response
 |Status|Body|Description|
 |--|--|--|
-|200|`config`|Text message|
+|200|`config`|configuration data|
 |401||rejected|
 |404||No exists|
 
-See more information about `config` part in [here](https://github.com/dapucita/haxbotron/wiki/Discord-Webhook-Configuration).
+See more information about `config` part in [here](https://github.com/dapucita/haxbotron/wiki/Discord-Webhook-Configuration#configuration-properties).
+
+### 📦 Set Discord Webhook Configuration
+#### Request
+|Method|Request URL|Description|
+|--|--|--|
+|POST|/:ruid/social/discord/webhook|Get Discord webhook configuration from the game room `:ruid`|
+
+#### Request Parameter
+|Name|Description|
+|--|--|
+|ruid|Target room's `ruid`|
+
+#### Request Body
+|Type|Description|Required|
+|--|--|--|
+|`config`|configuration data|Yes|
+
+#### Response
+|Status|Body|Description|
+|--|--|--|
+|201||Set completed|
+|400||Request body is unfulfilled|
+|401||Rejected|
+|404||No exists game room|
+
+See more information about `config` part in [here](https://github.com/dapucita/haxbotron/wiki/Discord-Webhook-Configuration#configuration-properties).
 
 ### 📦 Get Notice
 #### Request
